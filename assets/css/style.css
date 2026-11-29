@@ -3790,3 +3790,8 @@ body.task-case .task-problem .task-keep-br br{display:inline!important}
 }
 @keyframes scrollDrop{0%{transform:translateY(-100%)}100%{transform:translateY(250%)}}
 @media (prefers-reduced-motion:reduce){.showcase__scroll-track i{animation:none;transform:none}}
+
+/* TASK: phase 2 / post-launch notes (reuses the Problem cards, two columns) */
+body.task-case .task-phase{height:auto;padding-bottom:calc(80*var(--px))}
+@media (min-width:821px){body.task-case .task-phase .task-problem__issues{grid-template-columns:repeat(2,calc(440*var(--px)));width:calc(900*var(--px))}}
+@media (min-width:821px){body.task-case .task-phase p br{display:inline!important}}
