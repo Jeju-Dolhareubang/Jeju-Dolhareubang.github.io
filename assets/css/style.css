@@ -3982,9 +3982,9 @@ body.about-page .about-chat.is-seen .about-chat__msg{animation:none}
 .mtab__box p{margin:0 0 12px;color:rgba(255,255,255,.42);font-size:13px;line-height:1.3}
 .mtab__box strong,body .gnb .menu .mtab__box strong a{display:block;color:#fff;font-size:18px;font-weight:600;line-height:1.45;letter-spacing:-.02em;overflow-wrap:anywhere}
 body .gnb .menu .mtab__box strong a:hover{color:#a8f86a}
-.mtab__actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:22px}
+.mtab__actions{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:22px 16px}
 body .gnb .menu .mtab__actions a{display:grid;place-items:center;height:42px;border-radius:999px;background:#fff;color:#111;font-size:14px;font-weight:600;transition:background .2s}
-body .gnb .menu .mtab__actions a:hover{background:#a8f86a}
+body .gnb .menu .mtab__actions a:hover{background:#bdbdbd;color:#111}
 body .gnb .menu .menu__bar,body .gnb .menu.is-open .menu__bar{justify-content:center}
 /* menu bar: icon + one word, centred, with nothing clipped */
 body .gnb .menu .menu__label{height:auto;padding:0;overflow:visible;clip-path:none}

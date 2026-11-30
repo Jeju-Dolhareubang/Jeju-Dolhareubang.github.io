@@ -554,7 +554,7 @@
       box('General Inquiries', '<a href="mailto:' + mail + '">' + mail + '</a>'),
       box('Status', 'Open to work · 2026'),
       '<div class="mtab__box mtab__actions"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=' + mail + '" target="_blank" rel="noopener">Gmail</a>' +
-        '<a href="mailto:' + mail + '">메일 앱</a></div>'
+        '<a href="https://www.linkedin.com/in/%EB%8B%A8%EB%B9%84-%EB%B0%95-139673229/" target="_blank" rel="noopener">LinkedIn</a></div>'
     ]]
   ];
 
