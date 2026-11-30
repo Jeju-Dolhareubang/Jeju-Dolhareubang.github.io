@@ -16,9 +16,16 @@
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   var heads = root.querySelectorAll('.about-like__head');
   var ticking = false;
+  var logo = document.querySelector('.gnb__logo');
   function rise() {
     ticking = false;
     var vh = window.innerHeight;
+    // the white header logo turns dark while a light panel is behind it
+    var dark = Array.prototype.some.call(document.querySelectorAll('.about-chat, .about-like'), function (s) {
+      var box = s.getBoundingClientRect();
+      return box.top < 40 && box.bottom > 40;
+    });
+    if (logo) logo.style.color = dark ? '#111' : '';
     Array.prototype.forEach.call(heads, function (h) {
       var cs = getComputedStyle(h);
       if (cs.position !== 'sticky' || reduce.matches) { h.style.opacity = ''; h.style.translate = ''; return; }

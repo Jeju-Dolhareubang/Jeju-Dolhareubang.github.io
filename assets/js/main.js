@@ -521,3 +521,67 @@
 
   onScroll();
 })();
+
+/* ---------- GNB panel: Work / Contact tabs and an About link ---------- */
+(function () {
+  var panel = document.querySelector('.menu__panel');
+  var logo = document.querySelector('.gnb__logo');
+  if (!panel || !logo) return;
+  var root = logo.getAttribute('href').replace('index.html', '');
+  var mail = 'danbi960214@gmail.com';
+
+  function row(href, title) {
+    var outside = /^(mailto|https):/.test(href);
+    var here = /^work\//.test(href) && location.pathname.slice(-href.length - 1) === '/' + href;
+    return '<a class="mtab__row' + (here ? ' is-current" aria-current="page' : '') + '" href="' + (outside ? href : root + href) + '"' +
+      (/^https:/.test(href) ? ' target="_blank" rel="noopener"' : '') + '>' + title + '</a>';
+  }
+
+  function box(label, value) {
+    return '<div class="mtab__box"><p>' + label + '</p><strong>' + value + '</strong></div>';
+  }
+
+  var tabs = [
+    ['work', 'Work', [
+      row('work/task.html', '업무 요청 시스템'),
+      row('work/neople-developers.html', 'Neople Developers'),
+      row('work/dnf-cms.html', '던파 유니버스 CMS'),
+      row('work/media-insight.html', 'Media Insight'),
+      row('work/cyphers.html', '사이퍼즈 프로모션 배너')
+    ]],
+    ['about', 'About', 'about.html'], // a single page: a link, not a tab
+    ['contact', 'Contact', [
+      box('General Inquiries', '<a href="mailto:' + mail + '">' + mail + '</a>'),
+      box('Status', 'Open to work · 2026'),
+      '<div class="mtab__box mtab__actions"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=' + mail + '" target="_blank" rel="noopener">Gmail</a>' +
+        '<a href="mailto:' + mail + '">메일 앱</a></div>'
+    ]]
+  ];
+
+  // while the menu is open, the word at the right of the bar is a real link home
+  var home = document.createElement('a');
+  home.className = 'menu__home';
+  home.href = root + 'index.html';
+  home.textContent = 'Home';
+  panel.parentNode.insertBefore(home, panel);
+
+  var onAbout = /about\.html$/.test(location.pathname);
+  var first = 'work';
+  panel.innerHTML =
+    '<div class="mtab__tabs">' + tabs.map(function (t) {
+      if (typeof t[2] === 'string') return '<a class="mtab__link' + (onAbout ? ' is-current" aria-current="page' : '') + '" href="' + root + t[2] + '">' + t[1] + '</a>';
+      return '<button type="button" role="tab" id="mtab-' + t[0] + '" aria-controls="mlist-' + t[0] + '" aria-selected="' + (t[0] === first) + '">' + t[1] + '</button>';
+    }).join('') + '</div>' +
+    tabs.filter(function (t) { return typeof t[2] !== 'string'; }).map(function (t) {
+      return '<div class="mtab__list" role="tabpanel" id="mlist-' + t[0] + '" aria-labelledby="mtab-' + t[0] + '" data-lenis-prevent' + (t[0] === first ? '' : ' hidden') + '>' + t[2].join('') + '</div>';
+    }).join('');
+
+  panel.addEventListener('click', function (e) {
+    var btn = e.target.closest('[role="tab"]');
+    if (!btn) return;
+    Array.prototype.forEach.call(panel.querySelectorAll('[role="tab"]'), function (b) {
+      b.setAttribute('aria-selected', b === btn);
+      panel.querySelector('#' + b.getAttribute('aria-controls')).hidden = b !== btn;
+    });
+  });
+})();

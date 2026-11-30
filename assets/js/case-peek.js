@@ -4,17 +4,14 @@
   var close = document.querySelector('.task-case__close');
   var links = Array.prototype.slice.call(document.querySelectorAll('.task-project-nav a'));
   if (!close || !links.length || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
-  var THUMB = { 'task': 'task', 'neople-developers': 'nd', 'dnf-cms': 'dfu', 'media-insight': 'mi', 'cyphers': 'cy' };
 
   var pop = document.createElement('nav');
   pop.className = 'case-peek';
   pop.setAttribute('aria-label', '이전 · 다음 프로젝트');
   pop.innerHTML = links.map(function (a, i) {
-    var key = (a.getAttribute('href').match(/([\w-]+)\.html/) || [])[1];
-    var text = function (sel) { var n = a.querySelector(sel); return n ? n.textContent.trim() : ''; };
+    var title = a.querySelector('strong');
     return '<a class="case-peek__item" href="' + a.getAttribute('href') + '">' +
-      (THUMB[key] ? '<img src="../assets/img/showcase/' + THUMB[key] + '.jpg" alt="">' : '') +
-      '<span><small>' + (i === 0 ? '이전 프로젝트' : '다음 프로젝트') + '</small><b>' + text('strong') + '</b><em>' + text('span') + '</em></span></a>';
+      '<small>' + (i === 0 ? '이전 프로젝트' : '다음 프로젝트') + '</small><b>' + (title ? title.textContent.trim() : '') + '</b></a>';
   }).join('');
   close.insertAdjacentElement('afterend', pop);
 
