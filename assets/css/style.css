@@ -4003,3 +4003,8 @@ body.about-page .about-like .about-like__sub{margin:16px 0 0;color:rgba(255,255,
 .like-toggle__btn i{position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transform:translateX(26px);transition:transform .35s cubic-bezier(.22,1,.36,1)}
 .like-toggle__btn[aria-checked="true"]{background:#2fbf63}
 .like-toggle__btn[aria-checked="true"] i{transform:translateX(0)}
+/* Experience → ON / OFF: both black now, so no lifted cover panel and no gap between them */
+body.about-page .about-experience{padding-bottom:calc(80*var(--px))}
+body.about-page .about-like{margin-top:0;border-radius:0;transform:none!important;will-change:auto}
+/* About: no "잘할 자신 있습니다" shout above the footer */
+body.about-page .foot__shout{display:none}
