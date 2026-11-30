@@ -3,12 +3,16 @@
   var root = document.querySelector('[data-like]');
   if (!root) return;
   var btn = root.querySelector('.like-toggle__btn');
+  var toggle = root.querySelector('.like-mode');
   function set(mode) {
     root.setAttribute('data-mode', mode);
     btn.setAttribute('aria-checked', mode === 'on' ? 'true' : 'false');
     Array.prototype.forEach.call(root.querySelectorAll('[data-panel]'), function (p) {
       p.hidden = p.getAttribute('data-panel') !== mode;
     });
+    // the toggle travels with the visible title
+    var head = root.querySelector('[data-panel="' + mode + '"] .about-like__head');
+    head.insertBefore(toggle, head.firstChild);
     // let the parallax pick up the newly shown cards
     window.dispatchEvent(new Event('scroll'));
   }
@@ -21,7 +25,7 @@
     ticking = false;
     var vh = window.innerHeight;
     // the white header logo turns dark while a light panel is behind it
-    var dark = Array.prototype.some.call(document.querySelectorAll('.about-chat, .about-like'), function (s) {
+    var dark = Array.prototype.some.call(document.querySelectorAll('.about-chat'), function (s) {
       var box = s.getBoundingClientRect();
       return box.top < 40 && box.bottom > 40;
     });
