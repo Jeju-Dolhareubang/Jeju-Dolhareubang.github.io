@@ -13,7 +13,6 @@ ROOT = Path(__file__).resolve().parent.parent
 PAGES = {
     'index.html': 'home',
     'about.html': 'about',
-    'work.html': 'work',
     'work/task.html': 'work',
     'work/neople-developers.html': 'work',
     'work/dnf-cms.html': 'work',

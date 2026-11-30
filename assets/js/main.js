@@ -486,6 +486,12 @@
       item.addEventListener('blur', function () { scHover = null; queue(); });
     });
     if (scList) scList.addEventListener('pointerleave', function () { scHover = null; queue(); });
+    // clicking the display opens the project it is showing (same transition as the list link)
+    var scDesk = $('[data-desk-mock]', showcase);
+    if (scDesk) scDesk.addEventListener('click', function () {
+      var item = scItems[scCurrent < 0 ? 0 : scCurrent];
+      if (item) item.click();
+    });
     if (scMore && scBio) scMore.addEventListener('click', function () {
       var open = scMore.getAttribute('aria-expanded') !== 'true';
       scMore.setAttribute('aria-expanded', open ? 'true' : 'false');
