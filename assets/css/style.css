@@ -4163,3 +4163,30 @@ body .gnb .menu .menu__panel a.menu__row.menu__row--sub.is-current{color:#fff}
   .pr-notes li i{left:16px;top:19px;width:12px;height:12px}
 }
 @media (prefers-reduced-motion:reduce){.pr-cursor{animation:none}}
+
+/* Design process flow, plain cards (no icons): number, title and caption with thin curves */
+.pf--cards .pf-card{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--y)*var(--u));width:calc(260*var(--u));min-height:calc(130*var(--u));padding:calc(22*var(--u)) calc(26*var(--u));border:1px solid rgba(255,255,255,.14);border-radius:calc(28*var(--u));background:rgba(255,255,255,.07);display:flex;flex-direction:column;justify-content:center;gap:calc(4*var(--u))}
+.pf--cards .pf-card small{font-family:Montserrat,sans-serif!important;font-size:max(calc(15*var(--u)),10px);font-weight:700;letter-spacing:.1em;color:#8df8ab;--ff:initial}
+.pf--cards .pf-card strong{font-size:max(calc(28*var(--u)),14px);font-weight:700;line-height:1.2;letter-spacing:-.03em;color:#fafafa;--ff:var(--font-small)}
+.pf--cards .pf-card span{font-size:max(calc(17*var(--u)),11px);line-height:1.4;color:#a1a1a1;--ff:var(--font-small)}
+@media (max-width:820px){
+  .pf--cards .pf-card{position:relative;left:auto;top:auto;width:auto;min-height:0;padding:18px 22px;border-radius:20px}
+  .pf--cards .pf-card:not(:last-child)::after{content:"↓";position:absolute;left:28px;bottom:-26px;font-size:16px;color:rgba(255,255,255,.4)}
+}
+/* Phones: the GNB is the logo on the left and a hamburger button on the right; opening it drops the menu panel full width */
+@media (max-width:820px){
+  html body .gnb .menu{left:auto;right:20px;top:13px;width:46px;margin:0;transform:none;border-radius:14px}
+  html body .gnb .menu.is-open{left:auto;right:16px;width:calc(100vw - 32px);border-radius:20px}
+  html body .gnb .menu .menu__bar{width:100%;height:46px;min-height:46px;padding:0;justify-content:center}
+  html body .gnb .menu.is-open .menu__bar{height:60px;min-height:60px;padding:0 20px;justify-content:flex-end}
+  html body .gnb .menu .menu__label{flex:none;width:100%;height:100%;padding:0;gap:0;font-size:0;justify-content:center;align-items:center;overflow:visible}
+  html body .gnb .menu.is-open .menu__label{width:auto}
+  html body .gnb .menu .menu__grip{display:none}
+  html body .gnb .menu .menu__label::after,html body .gnb .menu.is-open .menu__label::after{content:"";display:block;visibility:visible;flex:none;width:22px;height:16px;line-height:0;transform:none;
+    background:linear-gradient(#fff,#fff) 0 0/100% 2px no-repeat,linear-gradient(#fff,#fff) 0 50%/100% 2px no-repeat,linear-gradient(#fff,#fff) 0 100%/100% 2px no-repeat}
+  html body .gnb .menu.is-open .menu__label::after{width:20px;height:20px;
+    background:linear-gradient(45deg,transparent calc(50% - 1px),#fff calc(50% - 1px),#fff calc(50% + 1px),transparent calc(50% + 1px)),linear-gradient(-45deg,transparent calc(50% - 1px),#fff calc(50% - 1px),#fff calc(50% + 1px),transparent calc(50% + 1px))}
+  html body .gnb .menu .menu__status{display:none!important}
+  html body .gnb .menu.is-open .menu__home{left:20px;right:auto}
+  html body .gnb .menu .menu__panel,html body .gnb .menu.is-open .menu__panel{width:100%}
+}
