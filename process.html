@@ -19,7 +19,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="assets/vendor/phosphor/style.css">
-<link rel="stylesheet" href="assets/css/style.css?v=pflow-20261202d">
+<link rel="stylesheet" href="assets/css/style.css?v=stage-20261202b">
 <!-- Vercel Web Analytics: loaded only on the Vercel deployment (the path does not exist on GitHub Pages or locally) -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -82,29 +82,100 @@
     <p class="pr-map__note">시안과 구현 사이에 끊김 없이, 같은 기준으로 이어지는 흐름입니다.</p>
   </figure>
 
+  <section class="pr-stage" aria-label="Claude Code로 구현하는 모습">
+    <div class="pr-stage__inner">
+      <div class="pr-stage__chat" data-speed="-0.05">
+        <div class="pr-chat">
+          <i class="ph ph-chat-circle-dots" aria-hidden="true"></i>
+          <p><span data-type="메인 화면 시안 기준으로 구현해 줘">메인 화면 시안 기준으로 구현해 줘</span><b class="pr-chat__send" aria-hidden="true"><i class="ph ph-arrow-up-right"></i></b></p>
+        </div>
+        <ul class="pr-log" aria-hidden="true">
+          <li><small>Claude Code · 방금</small>화면을 구현했어요</li>
+          <li><small>단비 · 1분 전</small>카드 간격만 좀 줄여 줘</li>
+        </ul>
+      </div>
+
+      <div class="pr-stage__comp" data-speed="0.04" aria-hidden="true">
+        <div class="pr-comp"><span></span><i></i><i></i></div>
+        <div class="pr-comp pr-comp--pick"><span></span><i></i><i></i>
+          <em class="pr-cursor"><svg viewBox="0 0 16 16" width="18" height="18"><path d="M2 1.5l11 5-4.6 1.6L6.8 13z" fill="#fff"/></svg><b>Danbi</b></em>
+        </div>
+        <div class="pr-chips"><span>Button</span><span>Card</span><span>Input</span><span>Tag</span></div>
+      </div>
+
+      <div class="pr-stage__device" data-reveal>
+        <div class="pr-device">
+          <div class="pr-device__screen">
+            <img src="assets/img/showcase/nd.jpg" alt="Claude Code로 구현한 Neople Developers 화면" width="1600" height="900" loading="lazy" decoding="async">
+            <span class="pr-device__badge"><img src="assets/img/figma/tool-figma.png" alt="" width="18" height="18">Claude Code로 구현됨</span>
+          </div>
+          <div class="pr-device__base"></div>
+        </div>
+      </div>
+
+      <div class="pr-stage__tree" data-speed="-0.07" aria-hidden="true">
+        <span class="pr-node pr-node--hot">Design System</span>
+        <span class="pr-node">Foundation</span><span class="pr-node">Components</span>
+        <span class="pr-node">Color</span><span class="pr-node">Type</span><span class="pr-node">Button</span><span class="pr-node">Card</span>
+      </div>
+
+      <div class="pr-stage__notes" data-speed="0.06">
+        <p class="pr-notes__title">수정 요청 예시</p>
+        <ul class="pr-notes" aria-label="수정 요청 예시">
+          <li><i style="--c:#ff6b5e"></i>버튼 간격을 8px 줄여 줘</li>
+          <li><i style="--c:#a78bfa"></i>카드 그림자를 더 연하게<small>시안의 톤과 같은 수준으로 맞춰 줘</small></li>
+          <li><i style="--c:#fbbf24"></i>모바일에서 제목이 두 줄로 넘어가지 않게</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section class="pr-steps" aria-label="진행 단계">
     <ol>
       <li class="pr-step" data-reveal>
         <span class="pr-step__n">01</span>
         <div class="pr-step__body"><small>Design System</small><h3>디자인 시스템을 코드로</h3><p>기존에 Figma로 작업해 둔 디자인 시스템을 코드로 정리해 두었습니다. 색, 타이포, 컴포넌트가 화면 구현의 기준이 되도록 한 곳에 모았어요.</p>
-          <span class="pr-step__tags"><span>Figma</span><span>Design System</span></span></div>
+          <span class="pr-step__tags"><span>Figma</span><span>Design System</span></span>
+          <ul class="pr-step__out"><li class="pr-step__out-head"><img src="assets/img/like/puzzle.png" alt="" width="32" height="32" loading="lazy" decoding="async">이 단계에서 얻는 것</li><li>색 · 타이포 · 컴포넌트가 코드로 정리된 디자인 시스템</li><li>화면 구현의 기준이 되는 한 곳의 소스</li></ul></div>
       </li>
       <li class="pr-step" data-reveal>
         <span class="pr-step__n">02</span>
         <div class="pr-step__body"><small>Key Screen</small><h3>메인 화면 시안</h3><p>그 기준을 토대로 메인 화면 시안을 Figma에서 먼저 작업했습니다. 전체 화면의 톤과 구조는 이 한 장에서 정해집니다.</p>
-          <span class="pr-step__tags"><span>Figma</span></span></div>
+          <span class="pr-step__tags"><span>Figma</span></span>
+          <ul class="pr-step__out"><li class="pr-step__out-head"><img src="assets/img/like/palette.png" alt="" width="32" height="32" loading="lazy" decoding="async">이 단계에서 얻는 것</li><li>전체 화면의 톤과 구조를 정한 메인 화면 시안 1장</li><li>라이브 서비스의 개선 사항을 정리한 프롬프트</li></ul></div>
       </li>
       <li class="pr-step" data-reveal>
         <span class="pr-step__n">03</span>
         <div class="pr-step__body"><small>Prompt & Revise</small><h3>프롬프트로 구현하고 수정</h3><p>구현은 프롬프트로 요청했습니다. 결과가 나오면 확인하고 수정을 요청하는 방식으로 화면을 다듬어 갔어요.</p>
-          <span class="pr-step__tags"><span>Claude Code</span><span>Prompt</span></span></div>
+          <span class="pr-step__tags"><span>Claude Code</span><span>Prompt</span></span>
+          <ul class="pr-step__out"><li class="pr-step__out-head"><img src="assets/img/like/balloon.png" alt="" width="32" height="32" loading="lazy" decoding="async">이 단계에서 얻는 것</li><li>시안과 디자인 시스템을 기준으로 구현된 화면</li><li>확인 → 수정 요청을 반복해 다듬은 결과물</li></ul></div>
       </li>
       <li class="pr-step" data-reveal>
         <span class="pr-step__n">04</span>
         <div class="pr-step__body"><small>Figma Sync</small><h3>유지보수를 위해 Figma로</h3><p>유지보수 운영을 위해, 구현된 화면을 토대로 Figma로 추출되게 진행했습니다. 코드와 디자인 파일이 같은 기준을 유지합니다.</p>
-          <span class="pr-step__tags"><span>Figma</span><span>Maintenance</span></span></div>
+          <span class="pr-step__tags"><span>Figma</span><span>Maintenance</span></span>
+          <ul class="pr-step__out"><li class="pr-step__out-head"><img src="assets/img/like/sync.png" alt="" width="32" height="32" loading="lazy" decoding="async">이 단계에서 얻는 것</li><li>구현된 화면에서 다시 추출한 Figma 파일</li><li>코드와 디자인이 같은 상태로 유지되는 운영 기준</li></ul></div>
       </li>
     </ol>
+  </section>
+
+  <section class="pr-const" aria-labelledby="pr-const-title">
+    <h2 id="pr-const-title" data-reveal>어떤 프로젝트에서도<br>변하지 않는 것.</h2>
+    <p class="pr-const__lead d1" data-reveal>작업의 크기와 상관없이, 이 방식으로 일할 때는 늘 이렇습니다.</p>
+    <ul class="pr-const__cards">
+      <li class="pr-const__card" data-reveal>
+        <span class="pr-const__art"><img src="assets/img/like/puzzle.png" alt="" width="256" height="256" loading="lazy" decoding="async"></span>
+        <h3>기준은 하나</h3><p>디자인 시스템이 모든 화면의 기준이에요. 시안도 구현도 같은 규칙에서 시작합니다.</p>
+      </li>
+      <li class="pr-const__card" data-reveal>
+        <span class="pr-const__art"><img src="assets/img/like/robot.png" alt="" width="256" height="256" loading="lazy" decoding="async"></span>
+        <h3>결과는 바로 확인</h3><p>구현 결과를 바로 보고 수정을 요청해요. 디자인과 구현 사이에 기다리는 시간이 없습니다.</p>
+      </li>
+      <li class="pr-const__card" data-reveal>
+        <span class="pr-const__art"><img src="assets/img/like/sync.png" alt="" width="256" height="256" loading="lazy" decoding="async"></span>
+        <h3>코드와 Figma는 같은 상태</h3><p>구현된 화면은 다시 Figma로 추출돼요. 유지보수 때도 같은 기준을 이어 갑니다.</p>
+      </li>
+    </ul>
   </section>
 
   <section class="pr-case" data-reveal>
@@ -136,5 +207,6 @@
 <script src="assets/js/office-guide.js?v=guide-20261129a"></script>
 <script data-goatcounter="https://danb2512.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="assets/js/soft-br.js?v=br-20261130a"></script>
+<script src="assets/js/process-stage.js?v=stage-20261202a"></script>
 </body>
 </html>
