@@ -532,7 +532,7 @@
 
   function row(href, title) {
     var outside = /^(mailto|https):/.test(href);
-    var here = /^work\//.test(href) && location.pathname.slice(-href.length - 1) === '/' + href;
+    var here = !outside && location.pathname.slice(-href.length - 1) === '/' + href;
     return '<a class="mtab__row' + (here ? ' is-current" aria-current="page' : '') + '" href="' + (outside ? href : root + href) + '"' +
       (/^https:/.test(href) ? ' target="_blank" rel="noopener"' : '') + '>' + title + '</a>';
   }
@@ -549,7 +549,10 @@
       row('work/media-insight.html', 'Media Insight'),
       row('work/cyphers.html', '사이퍼즈 프로모션 배너')
     ]],
-    ['about', 'About', 'about.html'], // a single page: a link, not a tab
+    ['about', 'About', [
+      row('about.html', 'About me'),
+      row('process.html', 'Design Process')
+    ]],
     ['contact', 'Contact', [
       box('General Inquiries', '<a href="mailto:' + mail + '">' + mail + '</a>'),
       box('Status', 'Open to work · 2026'),
@@ -565,14 +568,12 @@
   home.textContent = 'Home';
   panel.parentNode.insertBefore(home, panel);
 
-  var onAbout = /about\.html$/.test(location.pathname);
-  var first = 'work';
+  var first = /(about|process)\.html$/.test(location.pathname) ? 'about' : 'work';
   panel.innerHTML =
     '<div class="mtab__tabs">' + tabs.map(function (t) {
-      if (typeof t[2] === 'string') return '<a class="mtab__link' + (onAbout ? ' is-current" aria-current="page' : '') + '" href="' + root + t[2] + '">' + t[1] + '</a>';
       return '<button type="button" role="tab" id="mtab-' + t[0] + '" aria-controls="mlist-' + t[0] + '" aria-selected="' + (t[0] === first) + '">' + t[1] + '</button>';
     }).join('') + '</div>' +
-    tabs.filter(function (t) { return typeof t[2] !== 'string'; }).map(function (t) {
+    tabs.map(function (t) {
       return '<div class="mtab__list" role="tabpanel" id="mlist-' + t[0] + '" aria-labelledby="mtab-' + t[0] + '" data-lenis-prevent' + (t[0] === first ? '' : ' hidden') + '>' + t[2].join('') + '</div>';
     }).join('');
 

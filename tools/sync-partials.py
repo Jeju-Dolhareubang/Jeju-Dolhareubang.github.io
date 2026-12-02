@@ -13,19 +13,20 @@ ROOT = Path(__file__).resolve().parent.parent
 PAGES = {
     'index.html': 'home',
     'about.html': 'about',
+    'process.html': 'process',
     'work/task.html': 'work',
     'work/neople-developers.html': 'work',
     'work/dnf-cms.html': 'work',
     'work/media-insight.html': 'work',
     'work/cyphers.html': 'work',
 }
-TAG_ATTR = {'about.html': 'data-cta-text'}  # about animates the footer line itself
+TAG_ATTR = {'about.html': 'data-cta-text', 'process.html': 'data-cta-text'}  # about animates the footer line itself
 
 
 def render(tpl, page, current):
     root = '../' if page.startswith('work/') else ''
     out = tpl.replace('{{root}}', root)
-    for key in ('home', 'work', 'about'):
+    for key in ('home', 'work', 'about', 'process'):
         out = out.replace('{{cur_%s}}' % key, ' is-current' if key == current else '')
     return out.replace('{{tag_attr}}', TAG_ATTR.get(page, 'data-reveal'))
 
