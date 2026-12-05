@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Design Process — 박단비</title>
+<title>See how I work — 박단비</title>
 <meta name="description" content="디자인 시스템을 코드로 정리하고, 시안은 Figma로, 구현은 프롬프트로 진행하는 박단비의 디자인 프로세스">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="박단비 포트폴리오">
-<meta property="og:title" content="Design Process — 박단비">
+<meta property="og:title" content="See how I work — 박단비">
 <meta property="og:description" content="디자인 시스템을 코드로 정리하고, 시안은 Figma로, 구현은 프롬프트로 진행하는 디자인 프로세스">
 <meta property="og:url" content="https://jeju-dolhareubang.vercel.app/process.html">
 <meta property="og:image" content="https://jeju-dolhareubang.vercel.app/assets/img/og.jpg">
@@ -19,7 +19,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="assets/vendor/phosphor/style.css">
-<link rel="stylesheet" href="assets/css/style.css?v=pchero-20261205c">
+<link rel="stylesheet" href="assets/css/style.css?v=hiw-20261205">
 <!-- Vercel Web Analytics: loaded only on the Vercel deployment (the path does not exist on GitHub Pages or locally) -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -72,15 +72,59 @@
 
 <main class="pr">
   <header class="pr-head">
-    <p class="pr-head__eyebrow" data-reveal>DESIGN PROCESS</p>
+    <p class="pr-head__eyebrow" data-reveal>HOW I WORK</p>
     <h1 data-reveal class="d1">시안은 Figma로,<br>구현은 프롬프트로.</h1>
     <p class="pr-head__lead d2" data-reveal>기존에 Figma로 작업해 둔 디자인 시스템을 코드로 정리해 두었고, 이를 토대로 메인 화면 시안을 Figma에서 작업한 뒤 구현은 프롬프트로 요청했습니다. 결과가 나오면 수정을 요청하는 방식으로 진행했고, 유지보수 운영을 위해 구현된 화면이 Figma로 다시 추출되게 했습니다.</p>
   </header>
 
-  <figure class="pr-map" data-reveal>
-    <h2 class="pr-map__title">시안을 만들고, 프롬프트를 쓰고,<br>결과를 확인했습니다.</h2><div class="pf pf--cards" role="img" aria-label="작업 흐름: Design System(Figma → Code) → Key Screen(메인 화면 시안) → Prompt(구현 요청) → Result(확인 · 수정 요청, 다시 Prompt로) → Figma Sync(유지보수용 추출)"><svg class="pf-svg" viewBox="0 0 1600 600" aria-hidden="true"><path class="pf-line" d="M300 125 C316 125 313 345 330 345" pathLength="1"/><path class="pf-line" d="M590 345 C617 345 612 125 640 125" pathLength="1"/><path class="pf-line" d="M900 125 C922 125 918 365 940 365" pathLength="1"/><path class="pf-line" d="M1200 365 C1249 365 1240 175 1290 175" pathLength="1"/><path class="pf-line pf-line--loop" d="M1070 300 C1070 210 770 280 770 190" pathLength="1"/><circle class="pf-dot" cx="300" cy="125" r="3.5"/><circle class="pf-dot" cx="330" cy="345" r="3.5"/><circle class="pf-dot" cx="590" cy="345" r="3.5"/><circle class="pf-dot" cx="640" cy="125" r="3.5"/><circle class="pf-dot" cx="900" cy="125" r="3.5"/><circle class="pf-dot" cx="940" cy="365" r="3.5"/><circle class="pf-dot" cx="1200" cy="365" r="3.5"/><circle class="pf-dot" cx="1290" cy="175" r="3.5"/></svg><div class="pf-card pf-card--ds" style="--x:40;--y:60"><small>01</small><strong>Design System</strong><span>Figma → Code</span></div><div class="pf-card pf-card--key" style="--x:330;--y:280"><small>02</small><strong>Key Screen</strong><span>메인 화면 시안</span></div><div class="pf-card pf-card--prompt" style="--x:640;--y:60"><small>03</small><strong>Prompt</strong><span>구현 요청</span></div><div class="pf-card pf-card--result" style="--x:940;--y:300"><small>04</small><strong>Result</strong><span>확인 · 수정 요청</span></div><div class="pf-card pf-card--sync" style="--x:1290;--y:110"><small>05</small><strong>Figma Sync</strong><span>유지보수용 추출</span></div><span class="pf-label" style="--x:818;--y:236">수정 요청</span></div></div>
-    <p class="pr-map__note">시안과 구현 사이에 끊김 없이, 같은 기준으로 이어지는 흐름입니다.</p>
-  </figure>
+  <section class="pr-map" aria-label="작업 흐름: 시안을 만들고, 프롬프트를 쓰고, 결과를 확인했습니다">
+    <p class="pr-map__lead" data-reveal>시안과 구현 사이에 끊김 없이,<br>같은 기준으로 이어지는 흐름입니다.</p>
+    <ul class="pr-map__cards">
+      <li class="pm-card" data-reveal>
+        <div class="pm-art pm-art--ds" aria-hidden="true">
+          <p class="pm-ds__h">Tokens</p>
+          <div class="pm-ds__tokens"><span class="pm-ds__alias"></span><span class="pm-tok"><i></i>primary/default</span><span class="pm-tok">button-active</span></div>
+          <p class="pm-ds__h">Components</p>
+          <div class="pm-ds__grid">
+            <b class="b1">Button</b><b class="b2">Button</b><b class="b3">Button</b><b class="b4">Button</b><b class="b5">Button</b>
+            <b class="b1 p">Button</b><b class="b2 p">Button</b><b class="b3 p">Button</b><b class="b4 p">Button</b><b class="b5 p">Button</b>
+            <b class="b1 l"><s></s></b><b class="b2 l"><s></s></b><b class="b3 l"><s></s></b><b class="b4 l"><s></s></b><b class="b5 l"><s></s></b>
+          </div>
+        </div>
+        <p class="pm-cap"><b>시안을 만들고.</b> 디자인 시스템을 기준으로 메인 화면 시안을 Figma에서 먼저 만들었습니다.</p>
+      </li>
+      <li class="pm-card d1" data-reveal>
+        <div class="pm-art pm-art--loop" aria-hidden="true">
+          <span class="pm-ghost pm-ghost--top"></span>
+          <div class="pm-loop">
+            <p class="pm-loop__head"><b>Prompt</b><span>Claude Code</span></p>
+            <div class="pm-loop__grid">
+              <span class="pm-loop__tag">수정 반복</span>
+              <span class="pm-loop__brace"></span>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <b>요청</b><b>구현</b><b>확인</b><b>수정</b><b class="is-hot">완료</b><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <em class="pm-pin pm-pin--a">Prompt</em><em class="pm-pin pm-pin--b">Result</em>
+            </div>
+          </div>
+          <span class="pm-ghost pm-ghost--bottom"></span>
+        </div>
+        <p class="pm-cap"><b>프롬프트를 쓰고.</b> 구현은 프롬프트로 요청하고, 결과가 나오면 수정을 요청하며 화면을 다듬었습니다.</p>
+      </li>
+      <li class="pm-card d2" data-reveal>
+        <div class="pm-art pm-art--orbit" aria-hidden="true">
+          <svg class="pm-orbit__arcs" viewBox="0 0 400 400" fill="none"><path d="M40 270C60 170 130 120 200 120S340 170 360 270" stroke="rgba(255,255,255,.12)"/><path d="M120 330C120 230 160 150 200 150S280 230 280 330" stroke="rgba(255,255,255,.12)"/></svg>
+          <span class="pm-orbit__tag">Danbi</span>
+          <img class="pm-orbit__me" src="assets/img/about/profile-band.jpg" alt="" width="120" height="120" loading="lazy" decoding="async">
+          <span class="pm-orbit__ic" style="--x:10%;--y:62%"><img src="assets/img/figma/tool-figma.png" alt="" width="44" height="44"></span>
+          <span class="pm-orbit__ic" style="--x:88%;--y:62%"><img src="assets/img/nd/tool-figma.png" alt="" width="44" height="44"></span>
+          <span class="pm-orbit__ic" style="--x:30%;--y:86%"><img src="assets/img/figma/tool-visual-studio-code.png" alt="" width="44" height="44"></span>
+          <span class="pm-orbit__ic" style="--x:70%;--y:84%"><img src="assets/img/nd/tool-webstorm.png" alt="" width="44" height="44"></span>
+        </div>
+        <p class="pm-cap"><b>결과를 확인했습니다.</b> 구현 결과를 바로 확인하고, 마지막엔 Figma로 다시 추출해 유지보수 기준을 맞췄습니다.</p>
+      </li>
+    </ul>
+  </section>
 
   <section class="pc" data-pc aria-label="Claude Code와 대화하며 화면을 구현하는 과정">
     <div class="pc__track">
@@ -89,39 +133,38 @@
           <h2 class="pc-hero__title">디자인 시스템을<br>AI에 연결해<br><span>→ 바로 구현</span></h2>
           <ul class="pc-hero__tools" aria-label="사용한 도구">
             <li style="--x:2%;--y:58%;--r:-3deg;--d:0s"><img src="assets/img/nd/tool-claude.png" alt="" width="28" height="28">Claude Code</li>
-            <li style="--x:24%;--y:70%;--r:2deg;--d:-1.4s"><img src="assets/img/figma/tool-figma.png" alt="" width="28" height="28">Figma</li>
+            <li style="--x:24%;--y:70%;--r:2deg;--d:-1.4s"><img src="assets/img/nd/tool-figma.png" alt="" width="28" height="28">Figma</li>
             <li style="--x:33%;--y:57%;--r:-1deg;--d:-2.6s"><img src="assets/img/figma/tool-visual-studio-code.png" alt="" width="28" height="28">VS Code</li>
           </ul>
           <p class="pc-hero__p1">시안과 디자인 시스템을 기준으로 Claude가 화면을 구현하고, 방향은 제가 잡습니다.</p>
           <p class="pc-hero__p2">시안, 디자인 시스템, 그리고 수정 요청만 전달합니다.</p>
         </header>
         <div class="pc__panel">
-          <div class="pc-chat">
-            <div class="pc-chat__top">
-              <span class="pc-chat__who"><b class="pc-logo">D</b>단비<i aria-hidden="true">×</i><img src="assets/img/nd/tool-claude.png" alt="" width="20" height="20">Claude</span>
-              <span class="pc-chat__status">Connected</span>
-            </div>
+          <div class="pc-chat pc-term">
+            <div class="pc-term__bar"><span class="pc-term__dots"><i></i><i></i><i></i></span><span class="pc-term__title">claude — ~/neople-developers</span></div>
             <ol class="pc-chat__log" aria-live="polite">
+              <li class="pc-term__hello" data-s="-1"><b>✻</b><span><strong>Welcome to Claude Code</strong><small>cwd: ~/neople-developers</small></span></li>
               <li class="pc-msg pc-msg--me" data-s="0">메인 화면 시안과 디자인 시스템 기준으로 구현해 줘.</li>
-              <li class="pc-tool" data-s="0"><img src="assets/img/showcase/nd.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"><span><b>claude / build_screen</b>메인 화면 · 컴포넌트 12개</span></li>
-              <li class="pc-msg pc-msg--ai" data-s="0">메인 화면을 구현했어요.</li>
+              <li class="pc-tool" data-s="0"><span><b>Write(src/MainScreen.tsx)</b><em>⎿ 디자인 시스템 컴포넌트 12개로 메인 화면 구성</em></span></li>
+              <li class="pc-msg pc-msg--ai" data-s="0">메인 화면을 구현했어요. localhost:3000에서 확인해 보세요.</li>
               <li class="pc-msg pc-msg--me" data-s="1">버튼 간격을 8px 줄여 줘.</li>
-              <li class="pc-tool" data-s="1"><span class="pc-tool__ic"><i class="ph ph-sliders-horizontal" aria-hidden="true"></i></span><span><b>claude / update_style</b>Button gap 24px → 16px</span></li>
+              <li class="pc-tool" data-s="1"><span><b>Update(src/Button.tsx)</b><em>⎿ 1줄 수정</em><code class="del">- gap: 24px;</code><code class="add">+ gap: 16px;</code></span></li>
               <li class="pc-msg pc-msg--ai" data-s="1">버튼 간격을 16px로 맞췄어요.</li>
               <li class="pc-msg pc-msg--me" data-s="2">카드 그림자는 시안 톤처럼 더 연하게.</li>
-              <li class="pc-tool" data-s="2"><span class="pc-tool__ic"><i class="ph ph-sliders-horizontal" aria-hidden="true"></i></span><span><b>claude / update_style</b>Card shadow 24% → 8%</span></li>
+              <li class="pc-tool" data-s="2"><span><b>Update(src/Card.tsx)</b><em>⎿ 1줄 수정</em><code class="del">- box-shadow: … / .24;</code><code class="add">+ box-shadow: … / .08;</code></span></li>
               <li class="pc-msg pc-msg--ai" data-s="2">카드 그림자를 연하게 바꿨어요.</li>
               <li class="pc-msg pc-msg--me" data-s="3">구현된 화면을 Figma로 내보내 줘.</li>
-              <li class="pc-tool" data-s="3"><img src="assets/img/figma/tool-figma.png" alt="" width="64" height="64" loading="lazy" decoding="async"><span><b>claude / export_figma</b>메인 화면 → Figma</span></li>
+              <li class="pc-tool" data-s="3"><span><b>figma - export_screen (MCP)</b><em>⎿ 메인 화면 → Figma 파일</em></span></li>
               <li class="pc-msg pc-msg--ai" data-s="3">Figma 파일로 추출했어요. 유지보수에 그대로 쓰면 돼요.</li>
             </ol>
-            <div class="pc-chat__input" aria-hidden="true"><span class="pc-type" data-pc-type></span><i class="pc-caret"></i><b class="pc-send"><i class="ph ph-arrow-elbow-down-left"></i></b></div>
+            <div class="pc-chat__input" aria-hidden="true"><span class="pc-term__gt">&gt;</span><span class="pc-type" data-pc-type></span><i class="pc-caret"></i></div>
+            <p class="pc-term__hint">? for shortcuts</p>
           </div>
 
           <div class="pc-app" aria-hidden="true">
             <div class="pc-app__bar">
-              <span class="pc-app__brand"><b class="pc-logo">N</b>Neople Developers</span>
-              <span class="pc-app__file">메인 화면</span>
+              <span class="pc-app__dots"><i></i><i></i><i></i></span>
+              <span class="pc-app__url"><i class="ph ph-lock-simple"></i>localhost:3000<em>/ 메인 화면</em></span>
               <span class="pc-seg"><i class="is-on">Desktop</i><i>Tablet</i><i>Mobile</i></span>
               <span class="pc-app__export" data-pc-target="3"><i class="ph ph-export"></i>Export to Figma</span>
             </div>
@@ -148,17 +191,17 @@
                 </div>
                 <p class="pc-toast"><span data-pc-toast></span><b>되돌리기</b></p>
               </div>
-              <div class="pc-insp">
-                <p class="pc-insp__title" data-pc-title>Main screen</p>
-                <p class="pc-insp__sub" data-pc-sub>디자인 시스템 기준</p>
-                <p class="pc-insp__h">LAYOUT</p>
-                <span class="pc-row" data-pc-target="1"><i>Gap</i><b data-vals="24px,16px,16px,16px" data-hot="1"></b></span>
-                <span class="pc-row"><i>Padding</i><b>32px</b></span>
-                <p class="pc-insp__h">STYLE</p>
-                <span class="pc-row"><i>Radius</i><b>12px</b></span>
-                <span class="pc-row" data-pc-target="2"><i>Shadow</i><b data-vals="24%,24%,8%,8%" data-hot="2"></b></span>
-                <p class="pc-insp__h">SYNC</p>
-                <span class="pc-row"><i>Figma</i><b data-vals="—,—,—,최신" data-hot="3"></b></span>
+              <div class="pc-insp pc-dev">
+                <p class="pc-dev__tabs"><i>Elements</i><b>Styles</b><i>Console</i></p>
+                <p class="pc-insp__title"><span data-pc-title>main.home</span> {</p>
+                <p class="pc-insp__sub" data-pc-sub>MainScreen.tsx</p>
+                <span class="pc-row" data-pc-target="1"><i>gap</i><b data-vals="24px,16px,16px,16px" data-hot="1"></b></span>
+                <span class="pc-row"><i>padding</i><b>12px 20px</b></span>
+                <span class="pc-row"><i>border-radius</i><b>12px</b></span>
+                <span class="pc-row" data-pc-target="2"><i>box-shadow</i><b data-vals="rgb(0 0 0 / .24),rgb(0 0 0 / .24),rgb(0 0 0 / .08),rgb(0 0 0 / .08)" data-hot="2"></b></span>
+                <p class="pc-dev__close">}</p>
+                <p class="pc-insp__h">FIGMA SYNC</p>
+                <span class="pc-row"><i>status</i><b data-vals="—,—,—,synced" data-hot="3"></b></span>
               </div>
             </div>
             <span class="pc-cursor"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M2 1.5l11 5-4.6 1.6L6.8 13z" fill="#111" stroke="#fff" stroke-width="1"/></svg><b><img src="assets/img/nd/tool-claude.png" alt="" width="16" height="16">Claude</b></span>
@@ -168,93 +211,6 @@
     </div>
   </section>
 
-  <section class="ps" data-ps data-step="0" aria-label="진행 단계">
-    <div class="ps__stage" aria-hidden="true">
-      <div class="ps__screen">
-        <div class="psx-fit">
-          <div class="psx-cam">
-            <div class="psx">
-              <div class="psx-bar">
-                <span class="psx-brand"><b>N</b>Neople Developers</span>
-                <span class="psx-file" data-a="Figma · 메인 화면" data-b="localhost · 메인 화면"></span>
-                <span class="psx-export"><i class="ph ph-export"></i>Export to Figma</span>
-              </div>
-              <div class="psx-lib">
-                <p class="psx-lib__t">Design System</p>
-                <p class="psx-h">TOKENS</p>
-                <div class="psx-tokens"><span class="psx-alias"></span><span class="psx-tok"><i></i>primary/default</span><span class="psx-tok">button-active</span></div>
-                <p class="psx-h">COMPONENTS</p>
-                <div class="psx-comp">
-                  <b class="c1">Button</b><b class="c2">Button</b><b class="c3">Button</b>
-                  <b class="c1 p">Button</b><b class="c2 p">Button</b><b class="c3 p">Button</b>
-                  <b class="c1 l"><s></s></b><b class="c2 l"><s></s></b><b class="c3 l"><s></s></b>
-                </div>
-                <p class="psx-h">TYPE</p>
-                <p class="psx-type">Aa 가나다</p>
-              </div>
-              <div class="psx-canvas">
-                <div class="psx-board">
-                  <span class="psx-board__label"></span>
-                  <div class="psx-wire"><i></i><i></i><i></i><i></i><i></i></div>
-                  <img class="psx-img psx-img--a" src="assets/img/showcase/nd.jpg" alt="" width="1600" height="900" loading="lazy" decoding="async">
-                  <img class="psx-img psx-img--b" src="assets/img/nd/app-tobe.jpg" alt="" width="1600" height="908" loading="lazy" decoding="async">
-                  <span class="psx-sel"><em>Button</em></span>
-                  <span class="psx-cursor"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M2 1.5l11 5-4.6 1.6L6.8 13z" fill="#111" stroke="#fff"/></svg><b><img src="assets/img/nd/tool-claude.png" alt="" width="12" height="12">Claude</b></span>
-                </div>
-                <p class="psx-say">버튼 간격을 8px 줄여 줘</p>
-                <p class="psx-say psx-say--ai"><img src="assets/img/nd/tool-claude.png" alt="" width="14" height="14">Button gap 24px → 16px</p>
-                <p class="psx-toast"><img src="assets/img/figma/tool-figma.png" alt="" width="14" height="14">Figma 파일로 추출했어요</p>
-              </div>
-              <div class="psx-insp">
-                <p class="psx-insp__t">Button</p>
-                <p class="psx-insp__s">Primary · 디자인 시스템</p>
-                <p class="psx-h">LAYOUT</p>
-                <span class="psx-row psx-row--gap"><i>Gap</i><b><s>24px</s><u>16px</u></b></span>
-                <span class="psx-row"><i>Padding</i><b>12 · 20</b></span>
-                <p class="psx-h">STYLE</p>
-                <span class="psx-row"><i>Fill</i><b><em class="psx-dot"></em>primary</b></span>
-                <span class="psx-row"><i>Radius</i><b>10px</b></span>
-                <div class="psx-layers">
-                  <p class="psx-insp__t"><img src="assets/img/figma/tool-figma.png" alt="" width="14" height="14">Layers</p>
-                  <p class="psx-insp__s">구현 화면에서 추출</p>
-                  <ul><li class="on">메인 화면</li><li>Header</li><li>Section</li><li class="sub">Card</li><li class="sub">Card</li><li class="sub">Button</li></ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="ps__list">
-      <span class="ps__ruler" aria-hidden="true"><i data-ps-mark></i></span>
-      <ol>
-        <li class="ps-step is-on" data-step="0">
-          <span class="ps-step__n">01</span>
-          <h3>디자인 시스템을 코드로</h3>
-          <p>기존에 Figma로 작업해 둔 디자인 시스템을 코드로 정리해 두었습니다. 색, 타이포, 컴포넌트가 화면 구현의 기준이 되도록 한 곳에 모았어요.</p>
-          <ul class="ps-step__out"><li>색 · 타이포 · 컴포넌트가 코드로 정리된 디자인 시스템</li><li>화면 구현의 기준이 되는 한 곳의 소스</li></ul>
-        </li>
-        <li class="ps-step" data-step="1">
-          <span class="ps-step__n">02</span>
-          <h3>메인 화면 시안</h3>
-          <p>그 기준을 토대로 메인 화면 시안을 Figma에서 먼저 작업했습니다. 전체 화면의 톤과 구조는 이 한 장에서 정해집니다.</p>
-          <ul class="ps-step__out"><li>전체 화면의 톤과 구조를 정한 메인 화면 시안 1장</li><li>라이브 서비스의 개선 사항을 정리한 프롬프트</li></ul>
-        </li>
-        <li class="ps-step" data-step="2">
-          <span class="ps-step__n">03</span>
-          <h3>프롬프트로 구현하고 수정</h3>
-          <p>구현은 프롬프트로 요청했습니다. 결과가 나오면 확인하고 수정을 요청하는 방식으로 화면을 다듬어 갔어요.</p>
-          <ul class="ps-step__out"><li>시안과 디자인 시스템을 기준으로 구현된 화면</li><li>확인 → 수정 요청을 반복해 다듬은 결과물</li></ul>
-        </li>
-        <li class="ps-step" data-step="3">
-          <span class="ps-step__n">04</span>
-          <h3>유지보수를 위해 Figma로</h3>
-          <p>유지보수 운영을 위해, 구현된 화면을 토대로 Figma로 추출되게 진행했습니다. 코드와 디자인 파일이 같은 기준을 유지합니다.</p>
-          <ul class="ps-step__out"><li>구현된 화면에서 다시 추출한 Figma 파일</li><li>코드와 디자인이 같은 상태로 유지되는 운영 기준</li></ul>
-        </li>
-      </ol>
-    </div>
-  </section>
 
   <section class="pr-const" aria-labelledby="pr-const-title">
     <h2 id="pr-const-title" data-reveal>어떤 프로젝트에서도<br>변하지 않는 것.</h2>
@@ -299,12 +255,11 @@
 </footer>
 <!-- @end footer -->
 <script src="assets/js/lenis.min.js"></script>
-<script src="assets/js/main.js?v=menuabout-20261202a"></script>
+<script src="assets/js/main.js?v=hiw-20261205"></script>
 <script src="assets/js/scroll-blur.js?v=blur-20261123b"></script>
 <script src="assets/js/office-guide.js?v=guide-20261129a"></script>
 <script data-goatcounter="https://danb2512.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="assets/js/soft-br.js?v=br-20261130a"></script>
-<script src="assets/js/process-chat.js?v=chat-20261205d"></script>
-<script src="assets/js/process-steps.js?v=steps-20261205b"></script>
+<script src="assets/js/process-chat.js?v=chat-20261205f"></script>
 </body>
 </html>

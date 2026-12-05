@@ -551,7 +551,7 @@
     ]],
     ['about', 'About', [
       row('about.html', 'About me'),
-      row('process.html', 'Design Process')
+      row('process.html', 'See how I work')
     ]],
     ['contact', 'Contact', [
       box('General Inquiries', '<a href="mailto:' + mail + '">' + mail + '</a>'),

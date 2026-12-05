@@ -20,7 +20,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="assets/vendor/phosphor/style.css">
-<link rel="stylesheet" href="assets/css/style.css?v=nopeek-20261205">
+<link rel="stylesheet" href="assets/css/style.css?v=hiw-20261205">
 <!-- Vercel Web Analytics: loaded only on the Vercel deployment (the path does not exist on GitHub Pages or locally) -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -290,14 +290,59 @@
 <dialog class="flow-modal" aria-labelledby="flow-modal-title">
   <div class="flow-modal__box">
     <button class="flow-modal__close" type="button" aria-label="닫기" data-flow-close><i class="ph ph-x" aria-hidden="true"></i></button>
-    <header class="flow-modal__head"><small>DESIGN PROCESS</small><h2 id="flow-modal-title">시안을 만들고, 프롬프트를 쓰고,<br>결과를 확인했습니다.</h2></header>
-    <div class="flow-modal__img"><div class="pf pf--cards" role="img" aria-label="작업 흐름: Design System(Figma → Code) → Key Screen(메인 화면 시안) → Prompt(구현 요청) → Result(확인 · 수정 요청, 다시 Prompt로) → Figma Sync(유지보수용 추출)"><svg class="pf-svg" viewBox="0 0 1600 600" aria-hidden="true"><path class="pf-line" d="M300 125 C316 125 313 345 330 345" pathLength="1"/><path class="pf-line" d="M590 345 C617 345 612 125 640 125" pathLength="1"/><path class="pf-line" d="M900 125 C922 125 918 365 940 365" pathLength="1"/><path class="pf-line" d="M1200 365 C1249 365 1240 175 1290 175" pathLength="1"/><path class="pf-line pf-line--loop" d="M1070 300 C1070 210 770 280 770 190" pathLength="1"/><circle class="pf-dot" cx="300" cy="125" r="3.5"/><circle class="pf-dot" cx="330" cy="345" r="3.5"/><circle class="pf-dot" cx="590" cy="345" r="3.5"/><circle class="pf-dot" cx="640" cy="125" r="3.5"/><circle class="pf-dot" cx="900" cy="125" r="3.5"/><circle class="pf-dot" cx="940" cy="365" r="3.5"/><circle class="pf-dot" cx="1200" cy="365" r="3.5"/><circle class="pf-dot" cx="1290" cy="175" r="3.5"/></svg><div class="pf-card pf-card--ds" style="--x:40;--y:60"><small>01</small><strong>Design System</strong><span>Figma → Code</span></div><div class="pf-card pf-card--key" style="--x:330;--y:280"><small>02</small><strong>Key Screen</strong><span>메인 화면 시안</span></div><div class="pf-card pf-card--prompt" style="--x:640;--y:60"><small>03</small><strong>Prompt</strong><span>구현 요청</span></div><div class="pf-card pf-card--result" style="--x:940;--y:300"><small>04</small><strong>Result</strong><span>확인 · 수정 요청</span></div><div class="pf-card pf-card--sync" style="--x:1290;--y:110"><small>05</small><strong>Figma Sync</strong><span>유지보수용 추출</span></div><span class="pf-label" style="--x:818;--y:236">수정 요청</span></div></div></div>
-    <p class="flow-modal__desc">기존에 Figma로 작업해 둔 디자인 시스템을 코드로 정리해 두었고, 이를 토대로 메인 화면 시안을 Figma에서 작업한 뒤 구현은 프롬프트로 요청했습니다. 결과가 나오면 수정을 요청하는 방식으로 진행했고, 유지보수 운영을 위해 구현된 화면이 Figma로 다시 추출되게 했습니다.</p>
-    <a class="flow-modal__more" href="process.html">디자인 프로세스 자세히 보기 <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+    <header class="flow-modal__head"><small>HOW I WORK</small><h2 id="flow-modal-title">시안을 만들고, 프롬프트를 쓰고,<br>결과를 확인했습니다.</h2></header>
+    <div class="flow-modal__img">
+    <ul class="pr-map__cards">
+      <li class="pm-card">
+        <div class="pm-art pm-art--ds" aria-hidden="true">
+          <p class="pm-ds__h">Tokens</p>
+          <div class="pm-ds__tokens"><span class="pm-ds__alias"></span><span class="pm-tok"><i></i>primary/default</span><span class="pm-tok">button-active</span></div>
+          <p class="pm-ds__h">Components</p>
+          <div class="pm-ds__grid">
+            <b class="b1">Button</b><b class="b2">Button</b><b class="b3">Button</b><b class="b4">Button</b><b class="b5">Button</b>
+            <b class="b1 p">Button</b><b class="b2 p">Button</b><b class="b3 p">Button</b><b class="b4 p">Button</b><b class="b5 p">Button</b>
+            <b class="b1 l"><s></s></b><b class="b2 l"><s></s></b><b class="b3 l"><s></s></b><b class="b4 l"><s></s></b><b class="b5 l"><s></s></b>
+          </div>
+        </div>
+        <p class="pm-cap"><b>시안을 만들고.</b> 디자인 시스템을 기준으로 메인 화면 시안을 Figma에서 먼저 만들었습니다.</p>
+      </li>
+      <li class="pm-card d1">
+        <div class="pm-art pm-art--loop" aria-hidden="true">
+          <span class="pm-ghost pm-ghost--top"></span>
+          <div class="pm-loop">
+            <p class="pm-loop__head"><b>Prompt</b><span>Claude Code</span></p>
+            <div class="pm-loop__grid">
+              <span class="pm-loop__tag">수정 반복</span>
+              <span class="pm-loop__brace"></span>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <b>요청</b><b>구현</b><b>확인</b><b>수정</b><b class="is-hot">완료</b><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <em class="pm-pin pm-pin--a">Prompt</em><em class="pm-pin pm-pin--b">Result</em>
+            </div>
+          </div>
+          <span class="pm-ghost pm-ghost--bottom"></span>
+        </div>
+        <p class="pm-cap"><b>프롬프트를 쓰고.</b> 구현은 프롬프트로 요청하고, 결과가 나오면 수정을 요청하며 화면을 다듬었습니다.</p>
+      </li>
+      <li class="pm-card d2">
+        <div class="pm-art pm-art--orbit" aria-hidden="true">
+          <svg class="pm-orbit__arcs" viewBox="0 0 400 400" fill="none"><path d="M40 270C60 170 130 120 200 120S340 170 360 270" stroke="rgba(255,255,255,.12)"/><path d="M120 330C120 230 160 150 200 150S280 230 280 330" stroke="rgba(255,255,255,.12)"/></svg>
+          <span class="pm-orbit__tag">Danbi</span>
+          <img class="pm-orbit__me" src="assets/img/about/profile-band.jpg" alt="" width="120" height="120" loading="lazy" decoding="async">
+          <span class="pm-orbit__ic" style="--x:10%;--y:62%"><img src="assets/img/figma/tool-figma.png" alt="" width="44" height="44"></span>
+          <span class="pm-orbit__ic" style="--x:88%;--y:62%"><img src="assets/img/nd/tool-figma.png" alt="" width="44" height="44"></span>
+          <span class="pm-orbit__ic" style="--x:30%;--y:86%"><img src="assets/img/figma/tool-visual-studio-code.png" alt="" width="44" height="44"></span>
+          <span class="pm-orbit__ic" style="--x:70%;--y:84%"><img src="assets/img/nd/tool-webstorm.png" alt="" width="44" height="44"></span>
+        </div>
+        <p class="pm-cap"><b>결과를 확인했습니다.</b> 구현 결과를 바로 확인하고, 마지막엔 Figma로 다시 추출해 유지보수 기준을 맞췄습니다.</p>
+      </li>
+    </ul>
+    </div>
+    <a class="flow-modal__more" href="process.html">See how I work <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
   </div>
 </dialog>
 <script src="assets/js/lenis.min.js"></script>
-<script src="assets/js/main.js?v=menuabout-20261202a"></script>
+<script src="assets/js/main.js?v=hiw-20261205"></script>
 <script src="assets/js/hero-wave.js?v=wave-20261123"></script>
 <script src="assets/js/desk-mockup.js?v=mock-20261122"></script>
 <script src="assets/js/tools-dock.js?v=dock-20261122"></script>

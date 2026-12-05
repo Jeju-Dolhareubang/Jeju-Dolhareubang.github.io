@@ -17,7 +17,7 @@
   var prompts = items.filter(function (li) { return li.classList.contains('pc-msg--me'); })
     .map(function (li) { return li.textContent.trim(); });
   var toasts = ['Claude가 “메인 화면”을 만들었어요', 'Claude가 “메인 화면”을 수정했어요: 버튼 간격', 'Claude가 “메인 화면”을 수정했어요: 카드 그림자', 'Claude가 “메인 화면”을 Figma로 내보냈어요'];
-  var titles = [['Main screen', '디자인 시스템 기준'], ['Button', 'Primary · 디자인 시스템'], ['Card', 'Elevated · 디자인 시스템'], ['Export', 'Figma 파일로 추출']];
+  var titles = [['main.home', 'MainScreen.tsx'], ['.btn-primary', 'Button.tsx'], ['.card', 'Card.tsx'], ['main.home', 'MainScreen.tsx → Figma']];
   var thresholds = [0.22, 0.42, 0.62, 0.82];
   var INTRO = 0.17; // first part of the scroll: the opening hands over to the chat
   var current = null, typing = null, toastTimer = null;
@@ -27,7 +27,7 @@
   function type(text) {
     clearTimeout(typing);
     typeEl.classList.toggle('is-ph', !text);
-    if (!text) { typeEl.textContent = '변경할 내용을 입력하세요…'; return; }
+    if (!text) { typeEl.textContent = 'Try "화면을 모바일로 맞춰 줘"'; return; }
     if (still.matches) { typeEl.textContent = text; return; }
     var i = 0;
     typeEl.textContent = '';
