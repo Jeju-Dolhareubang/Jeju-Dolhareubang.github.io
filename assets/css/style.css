@@ -4368,3 +4368,5 @@ body.process-page .gnb__logo{mix-blend-mode:difference}
 .flow-modal__img{-webkit-mask:none;mask:none}
 .flow-modal{width:min(1120px,calc(100vw - 48px))}
 @media (max-width:820px){.flow-modal{width:calc(100vw - 24px)}}
+/* menu: version badge next to a case title (TASK v2) */
+.mtab__v{display:inline-block;margin-left:8px;padding:2px 7px;border-radius:6px;background:#51a2ff;color:#06142e;font-size:11px;font-weight:800;letter-spacing:.04em;line-height:1.4;vertical-align:middle;--ff:var(--font-small)}

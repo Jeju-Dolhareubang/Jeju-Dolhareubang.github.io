@@ -544,9 +544,12 @@
   var tabs = [
     ['work', 'Work', [
       row('work/task.html', '업무 요청 시스템'),
+      row('work/task-v2.html', '업무 요청 시스템 <span class="mtab__v">v2</span>'),
       row('work/neople-developers.html', 'Neople Developers'),
       row('work/dnf-cms.html', '던파 유니버스 CMS'),
+      row('work/dnf-cms-v2.html', '던파 유니버스 CMS <span class="mtab__v">v2</span>'),
       row('work/media-insight.html', 'Media Insight'),
+      row('work/media-insight-v2.html', 'Media Insight <span class="mtab__v">v2</span>'),
       row('work/cyphers.html', '사이퍼즈 프로모션 배너')
     ]],
     ['about', 'About', [

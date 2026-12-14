@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>업무 요청 시스템 v2 — 박단비 Case Study</title>
+<meta name="description" content="업무 요청 시스템 케이스 스터디">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="박단비 포트폴리오">
+<meta property="og:title" content="업무 요청 시스템 — 박단비 Case Study">
+<meta property="og:description" content="업무 요청 시스템 케이스 스터디">
+<meta property="og:url" content="https://jeju-dolhareubang.vercel.app/work/task-v2.html">
+<meta property="og:image" content="https://jeju-dolhareubang.vercel.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/vendor/phosphor/style.css">
+<link rel="stylesheet" href="../assets/css/style.css?v=menuv2-20261214">
+<link rel="stylesheet" href="../assets/css/task-v2.css?v=tv2-20261214o">
+<meta name="robots" content="noindex">
+<!-- Vercel Web Analytics: loaded only on the Vercel deployment (the path does not exist on GitHub Pages or locally) -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  (function () {
+    var h = location.hostname;
+    if (location.protocol === 'file:' || /\.github\.io$/.test(h) || h === 'localhost' || h === '127.0.0.1') return;
+    var s = document.createElement('script');
+    s.defer = true;
+    s.src = '/_vercel/insights/script.js';
+    document.head.appendChild(s);
+  })();
+</script>
+<!-- Microsoft Clarity (project ziizeiewro); the guard keeps it from loading twice -->
+<script type="text/javascript">
+  var skipMe = false; try { skipMe = !!localStorage.getItem("skipgc"); } catch (e) {}
+  if (!window.clarity && !skipMe) {
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ziizeiewro");
+  }
+</script>
+<script src="../assets/js/consent.js?v=consent-20261124a" defer></script>
+</head>
+<body class="task-case tv2">
+<div class="pt" aria-hidden="true"><span class="pt__mark">PARK DANBI</span></div>
+
+<!-- @header -->
+<header class="gnb">
+  <a class="gnb__logo" href="../index.html" aria-label="PARK DANBI 홈">PARK<br>DANBI<small>(SENIOR UI/UX DESIGNER)</small></a>
+  <nav class="menu" aria-label="주요 메뉴">
+    <button class="menu__bar" type="button" aria-expanded="false" aria-controls="menu-panel">
+      <span class="menu__label"><span class="menu__grip" aria-hidden="true"><span></span><span></span><span></span><span></span></span>Menu</span>
+    </button>
+    <div class="menu__panel" id="menu-panel">
+      <a class="menu__row" href="../index.html"><span>Home</span></a><a class="menu__row is-current" href="../index.html#work"><span>Work</span></a><a class="menu__row" href="../about.html"><span>About</span></a>
+      <div class="menu__foot">
+        <div><p>Contact</p><a href="mailto:danbi960214@gmail.com">danbi960214@gmail.com</a></div>
+        <div><p>Based in</p><a href="../about.html">Jeju, Korea</a></div>
+      </div>
+    </div>
+  </nav>
+  <a class="gnb__cta" href="https://mail.google.com/mail/?view=cm&fs=1&to=danbi960214@gmail.com" target="_blank" rel="noopener"><i class="ph ph-plus" aria-hidden="true"></i>Get in touch</a>
+</header>
+<!-- @end header -->
+<div class="menu-dim"></div>
+<div class="cursor" aria-hidden="true"></div>
+<div class="toast" role="status">상세 케이스는 준비 중이에요 · Case coming soon</div>
+
+
+<a class="task-case__close" href="../index.html#work" aria-label="프로젝트 목록으로 돌아가기"><i class="ph ph-caret-down" aria-hidden="true"></i></a>
+<main class="tv2-main">
+
+  <!-- Hero -->
+  <header class="tv2-hero">
+    <p class="tv2-hero__kicker"><span>Case 01 · 2022 – 2026</span><b>Internal Platform</b></p>
+    <h1>업무 요청 시스템</h1>
+    <p class="tv2-hero__lead">요청 유형이 늘어날수록 TASK는 찾기 어렵고, 쓰기 번거롭고, 확인하기 불편한 서비스가 되어 갔습니다. 메뉴를 업무 기준으로 다시 묶어, 요청부터 진행 확인까지 하나의 흐름으로 만들었습니다.</p>
+    <p class="tv2-hero__shows"><b>What this shows</b>조직 구조를 따라 흩어져 있던 메뉴와 정보를, 요청하는 사람의 흐름으로 다시 정리하기</p>
+    <ul class="tv2-chips"><li>NEOPLE</li><li>사내 인프라 플랫폼</li><li>리뉴얼</li></ul>
+    <dl class="tv2-meta">
+      <div><dt>Role</dt><dd>UI/UX 디자이너 · 디자인부터 프론트, QA까지</dd></div>
+      <div><dt>Timeline</dt><dd>2022 – 2026</dd></div>
+      <div><dt>Scope</dt><dd>대시보드 · 리스트 · 요청 폼 · 상세</dd></div>
+      <div><dt>Platform</dt><dd>사내 웹 서비스 · Figma · HTML/CSS</dd></div>
+    </dl>
+  </header>
+
+  <figure class="tv2-final">
+    <figcaption><span>task · main dashboard</span><span>Final design</span></figcaption>
+    <div class="tv2-final__screen"><video src="../assets/video/task-dashboard.webm" muted loop playsinline autoplay preload="metadata" aria-label="리뉴얼된 TASK 메인 대시보드 사용 화면"></video></div>
+  </figure>
+
+  <div class="tv2-sum">
+    <div class="tv2-sum__c tv2-sum__c--problem"><small>The problem</small><p>조직·팀 기준으로 나뉜 메뉴, 유형과 상관없이 긴 입력 폼, 흩어진 상태 정보 때문에 업무를 찾고, 쓰고, 확인하는 데 시간이 많이 들었습니다.</p></div>
+    <div class="tv2-sum__c tv2-sum__c--call"><small>The call</small><p>업무를 기준으로 메뉴를 다시 묶고, 요청 유형에 맞는 항목만 묻고, 상태와 진행 정보를 가장 먼저 보여 주기로 했습니다.</p></div>
+    <div class="tv2-sum__c tv2-sum__c--outcome"><small>The outcome</small><p>대시보드 · 리스트 · 요청 폼 · 상세 화면을 리뉴얼해 오픈했고, 오픈 후 받은 피드백은 Claude Code로 개선해 업데이트에 반영했습니다.</p></div>
+  </div>
+
+  <div class="tv2-body">
+    <nav class="tv2-toc" aria-label="케이스 목차">
+      <p>The walkthrough<span>Case 01 · TASK</span></p>
+      <a href="#start" data-also="journey cause who"><em>01</em><span>Problem<small>문제 정의</small></span></a>
+      <a href="#structure"><em>02</em><span>Structure<small>구조 정리</small></span></a>
+      <a href="#redesign" data-also="details"><em>03</em><span>Redesign<small>리디자인</small></span></a>
+      <a href="#outcome"><em>04</em><span>Outcome<small>결과</small></span></a>
+      <a href="#components" data-also="system next"><em>05</em><span>System<small>컴포넌트 · 디자인 시스템</small></span></a>
+    </nav>
+
+    <div class="tv2-content">
+
+      <!-- Where it started -->
+      <section class="tv2-sec" id="start">
+        <p class="tv2-eb">Where it started</p>
+        <h2>요청 하나에 세 번 막히는 서비스</h2>
+        <p class="tv2-lead">사용자 관찰과 기존 서비스 분석으로, 반복되는 불편을 세 가지로 정리했습니다. 업무를 찾을 때, 요청을 쓸 때, 진행 상황을 확인할 때마다 막혔습니다.</p>
+        <div class="tv2-quotes">
+          <figure class="tv2-q"><img src="../assets/img/task-asis-dashboard.png" alt="기존 메인 화면" loading="lazy"><blockquote>“담당 조직을 알아야 업무를 찾을 수 있다”</blockquote><figcaption>Issue 01 · 업무 탐색 구조</figcaption></figure>
+          <figure class="tv2-q"><img src="../assets/img/task-asis-form.png" alt="기존 요청 작성 화면" loading="lazy"><blockquote>“유형과 관계없이 긴 입력란에 직접 쓴다”</blockquote><figcaption>Issue 02 · 요청 작성 방식</figcaption></figure>
+          <figure class="tv2-q"><img src="../assets/img/task-asis-detail.png" alt="기존 상세 화면" loading="lazy"><blockquote>“진행 상황을 보려면 상세 하단까지 내려간다”</blockquote><figcaption>Issue 03 · 진행 상태 확인</figcaption></figure>
+        </div>
+        <p class="tv2-note">기존 TASK 화면 기준. 사내 보안 정책에 따라 화면은 축소·블러 처리했습니다.</p>
+      </section>
+
+      <!-- Current-state journey -->
+      <section class="tv2-sec" id="journey">
+        <p class="tv2-eb">Current-state journey</p>
+        <h2>찾고, 쓰고, 확인하는 네 단계</h2>
+        <p class="tv2-lead">요청자가 업무를 맡기고 결과를 확인하기까지의 흐름을 단계별로 놓고, 어디서 막히는지와 무엇으로 풀 수 있는지를 함께 적었습니다.</p>
+        <div class="tv2-jw">
+          <table class="tv2-j">
+            <thead><tr><th></th><th><small>Stage 1</small>업무 찾기</th><th><small>Stage 2</small>요청 작성</th><th><small>Stage 3</small>진행 확인</th><th><small>Stage 4</small>처리 과정 확인</th></tr></thead>
+            <tbody>
+              <tr><th>하는 일</th><td>메인에서 조직·팀 메뉴를 따라 업무를 찾는다</td><td>유형과 관계없이 같은 긴 폼에 직접 쓴다</td><td>리스트에서 내 요청을 찾아 상세로 들어간다</td><td>상세 하단까지 내려가 코멘트·히스토리를 본다</td></tr>
+              <tr class="tv2-j__think"><th>생각<small>추정</small></th><td>“이건 어느 팀에 요청해야 하지?”</td><td>“뭘 어디까지 써야 하지?”</td><td>“내 요청 지금 어디쯤이지?”</td><td>“누가 보고 있긴 한 걸까?”</td></tr>
+              <tr class="tv2-j__feel"><th>감정<small>추정</small></th><td colspan="4"><svg viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true"><polyline points="50,22 150,34 250,46 350,58" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg><ol><li style="--y:22px">막막함</li><li style="--y:34px">부담</li><li style="--y:46px" class="is-low">답답함</li><li style="--y:58px" class="is-low">불안</li></ol></td></tr>
+              <tr class="tv2-j__pain"><th>막히는 곳</th><td><span>담당 조직을 알아야 찾을 수 있음</span><span>80개 카테고리마다 폼이 다름</span></td><td><span>작성 편차와 누락이 잦음</span><span>형식을 매번 고민해야 함</span></td><td><span>긴급·점검 여부를 상세에서만 확인</span><span>진행 상태가 한눈에 보이지 않음</span></td><td><span>상태·담당·승인 정보가 흩어짐</span><span>코멘트를 보려면 스크롤</span></td></tr>
+              <tr class="tv2-j__opp"><th>기회</th><td><span>업무 기준 카테고리</span><span>자주 찾는 업무를 상단에</span></td><td><span>유형에 맞는 항목만 노출</span><span>기본 → 요청 → 첨부 단계</span></td><td><span>긴급·점검 라벨</span><span>상태별 색상 라벨</span><span>대시보드 진행 상태 카드</span></td><td><span>우측 타임라인</span><span>코멘트 패널 고정</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tv2-note">하는 일과 막히는 곳: 기존 서비스 분석과 사용자 관찰 기준. 생각과 감정: 각 단계를 제가 해석한 추정이며 측정한 값이 아닙니다. 기회: 리뉴얼에서 반영한 방향.</p>
+      </section>
+
+      <!-- Root cause -->
+      <section class="tv2-sec" id="cause">
+        <p class="tv2-eb">The root cause</p>
+        <h2>화면이 요청자보다 조직도를 먼저 따라갔습니다</h2>
+        <p class="tv2-lead">요청하는 사람은 ‘무엇을 맡길지’만 알면 됩니다. 하지만 메뉴는 처리하는 조직 기준으로 나뉘어 있었고, 입력과 확인도 업무의 성격과 상관없이 같은 모양이었습니다.</p>
+        <ol class="tv2-rows">
+          <li><i>01</i><b>찾을 때 조직부터 묻는다</b><span>조직·팀 기준 메뉴라, 원하는 업무를 찾으려면 담당 조직을 먼저 알아야 했습니다.</span></li>
+          <li><i>02</i><b>쓸 때 형식을 맡긴다</b><span>요청 유형과 관계없이 긴 입력란에 직접 작성해, 사람마다 내용과 빠진 항목이 달랐습니다.</span></li>
+          <li><i>03</i><b>확인할 때 정보를 흩어 둔다</b><span>상태·담당·승인 정보가 흩어져, 진행 상황을 보려면 상세 하단까지 이동해야 했습니다.</span></li>
+        </ol>
+      </section>
+
+      <!-- Who it's for -->
+      <section class="tv2-sec" id="who">
+        <p class="tv2-eb">Who it’s for</p>
+        <h2>요청하는 사람과 처리하는 사람, 두 흐름</h2>
+        <p class="tv2-lead">TASK에는 업무를 맡기는 요청자와, 요청을 받아 승인·처리하는 담당자가 함께 있습니다. 한쪽만 편해지지 않도록 두 역할의 흐름을 같이 봤습니다.</p>
+        <div class="tv2-who">
+          <article class="tv2-who__c tv2-who__c--req">
+            <header><p><i></i>요청자</p><span>사내 구성원 · 필요한 업무를 맡기고 결과를 기다림</span><b>담당 조직을 몰라도 맡길 업무를 바로 찾고, 지금 어디까지 왔는지 알고 싶다.</b></header>
+            <dl><div><dt>막히는 것</dt><dd>조직 기준 메뉴, 유형과 상관없는 긴 입력 폼, 상세 하단까지 내려가야 보이는 진행 상황</dd></div><div><dt>반영한 것</dt><dd>업무 기준 카테고리와 Quick 메뉴, 유형별 입력 항목, 대시보드 진행 상태 카드</dd></div></dl>
+          </article>
+          <article class="tv2-who__c tv2-who__c--admin">
+            <header><p><i></i>처리 담당자 · 관리자</p><span>각 팀 담당자 · 요청을 승인하고 처리함</span><b>먼저 처리할 요청을 빨리 찾고, 필요한 정보가 빠짐없이 들어온 요청을 받고 싶다.</b></header>
+            <dl><div><dt>막히는 것</dt><dd>상세에 들어가야만 보이는 긴급 여부, 사람마다 다른 작성 내용과 누락, 흩어진 코멘트</dd></div><div><dt>반영한 것</dt><dd>긴급·점검 라벨과 상태 색상, 유형별 필수 항목, 우측 고정 코멘트와 타임라인</dd></div></dl>
+          </article>
+        </div>
+        <p class="tv2-note">실제 서비스의 사용자 역할(요청자 · 관리자 모드)을 기준으로 정리했습니다. 개인 인터뷰 결과는 아닙니다.</p>
+      </section>
+
+      <!-- Structure map -->
+      <section class="tv2-sec" id="structure">
+        <p class="tv2-eb">Structure map</p>
+        <h2>작업하기 쉽게, 기존 구조부터 직접 정리했습니다</h2>
+        <p class="tv2-lead">조직·팀 기준으로 흩어진 메뉴를 업무 기준으로 다시 묶어 보며, 자주 쓰는 업무와 카테고리를 어디에 둘지 정했습니다.</p>
+        <div class="tv2-map" role="img" aria-label="TASK 서비스 구조도: 대시보드, 업무 요청, 모아보기, 요청 상세, 지원, 관리자 모드"><div class="task-arch-wrap"><div class="task-arch">
+      <div class="task-arch__legend"><span class="task-arch__chip task-arch__chip--existing">기존</span><span class="task-arch__chip task-arch__chip--new">신규</span><span class="task-arch__chip task-arch__chip--admin">관리자</span></div>
+      <div class="task-arch__cols">
+        <div class="task-arch__col"><span class="task-arch__head">대시보드</span><span class="task-arch__col-line"></span><div class="task-arch__nav"><span class="task-arch__item">내 요청 진척도 카드</span><span class="task-arch__item">팀 구성원 업무 요청</span><span class="task-arch__item">AI 어시스턴트</span><span class="task-arch__item">의견 보내기</span></div></div>
+        <div class="task-arch__col"><span class="task-arch__head">업무 요청</span><span class="task-arch__col-line"></span><div class="task-arch__nav"><span class="task-arch__item">Quick 메뉴</span><span class="task-arch__item">전체 카테고리</span><div class="task-arch__box"><span class="task-arch__item task-arch__item--existing">웹 서비스 권한</span><span class="task-arch__item task-arch__item--existing">DNS</span><span class="task-arch__item task-arch__item--existing">문의</span><span class="task-arch__item task-arch__item--existing">...</span></div><p class="task-arch__caption">카테고리마다 폼이 다름<br>80개 중 3개 예시</p></div></div>
+        <div class="task-arch__col"><span class="task-arch__head task-arch__head--active">모아보기</span><span class="task-arch__col-line"></span><div class="task-arch__nav"><span class="task-arch__item task-arch__item--existing">전체 업무 요청</span><span class="task-arch__item">나의 업무 요청</span><span class="task-arch__item">팀 구성원 업무 요청</span><span class="task-arch__item task-arch__item--existing">검색 창</span><span class="task-arch__item">검색 필터</span></div></div>
+        <div class="task-arch__col"><span class="task-arch__head">요청 상세</span><span class="task-arch__col-line"></span><div class="task-arch__nav"><span class="task-arch__item">요청 정보</span><span class="task-arch__item task-arch__item--existing">진행사항</span><span class="task-arch__item task-arch__item--existing">코멘트</span></div></div>
+        <div class="task-arch__col"><span class="task-arch__head">지원</span><span class="task-arch__col-line"></span><div class="task-arch__nav"><span class="task-arch__item">사용자 가이드</span><span class="task-arch__item task-arch__item--existing">점검 리포트</span><span class="task-arch__item task-arch__item--existing">로그인</span></div></div>
+        <div class="task-arch__col"><span class="task-arch__head task-arch__head--admin">관리자 모드</span><span class="task-arch__col-line"></span><div class="task-arch__nav"><span class="task-arch__item">팀 구성원 업무 요청</span><div class="task-arch__box task-arch__box--team"><span class="task-arch__item task-arch__item--existing task-arch__item--sm">팀 A</span><span class="task-arch__item task-arch__item--existing task-arch__item--sm">팀 B</span><span class="task-arch__item task-arch__item--existing task-arch__item--sm">팀 C...</span></div><p class="task-arch__caption">결재선 관리</p></div></div>
+      </div>
+    </div></div></div>
+        <p class="tv2-note">실제 서비스 구조를 기반으로 작성했으며, 사내 보안 정책에 따라 일부 메뉴 및 업무명은 일반화했습니다.</p>
+      </section>
+
+      <!-- Redesign: pick a screen -->
+      <section class="tv2-sec" id="redesign">
+        <p class="tv2-eb">The redesign</p>
+        <h2>업무를 기준으로, 요청부터 확인까지 한 흐름으로</h2>
+        <p class="tv2-lead">메인에서 업무를 찾고, 리스트에서 확인하고, 폼으로 요청하고, 상세에서 처리 과정을 봅니다. 네 개의 핵심 화면을 하나씩 정리했습니다.</p>
+        <div class="tv2-scrs">
+          <article class="tv2-scr" data-reveal>
+            <header><i>01</i><div><h3>메인 대시보드</h3><p>찾고, 바로 확인하는 첫 화면</p></div></header>
+            <figure><img src="../assets/img/task-dashboard-bento.webp" alt="메인 대시보드 화면" width="1920" height="1136"></figure>
+            <ul>
+              <li><b>업무 기준 카테고리</b><span>조직·팀 기준이던 메뉴를 업무 기준으로 다시 묶어, 담당 조직을 몰라도 맡길 업무를 찾을 수 있습니다.</span></li>
+              <li><b>Quick 메뉴</b><span>자주 쓰는 카테고리와 업무를 상단에 모아 매번 메뉴를 따라 들어가지 않게 했습니다.</span></li>
+              <li><b>진행 상태 카드</b><span>내가 요청한 업무의 현재 상황을 상단 카드로 요약해, 상세에 들어가지 않아도 확인합니다.</span></li>
+            </ul>
+          </article>
+          <article class="tv2-scr" data-reveal>
+            <header><i>02</i><div><h3>요청 리스트</h3><p>먼저 처리할 요청이 먼저 보이는 목록</p></div></header>
+            <figure><img src="../assets/img/task-list.webp" alt="요청 리스트 화면" width="1920" height="1136" loading="lazy"></figure>
+            <ul>
+              <li><b>긴급·점검 라벨</b><span>긴급·점검 요청은 제목 앞 라벨로 표시해, 관리자가 우선 처리할 요청을 한눈에 찾습니다.</span></li>
+              <li><b>상태 색상</b><span>승인 대기·처리 진행·종료 같은 상태를 색으로 구분해 목록에서 바로 읽히게 했습니다.</span></li>
+            </ul>
+          </article>
+          <article class="tv2-scr" data-reveal>
+            <header><i>03</i><div><h3>요청 작성 폼</h3><p>무엇을 써야 할지 고민하지 않는 폼</p></div></header>
+            <figure><img src="../assets/img/task-form.webp" alt="요청 작성 폼 화면" width="1920" height="1136" loading="lazy"></figure>
+            <ul>
+              <li><b>유형별 입력 항목</b><span>유형을 고르면 그 업무에 필요한 항목만 나와, 같은 긴 폼을 매번 채우지 않습니다.</span></li>
+              <li><b>단계별 작성</b><span>기본 정보 → 요청 정보 → 첨부 순서로 나눠 쓰고, 반복되던 공통 정보는 맨 위에 모았습니다.</span></li>
+              <li><b>작업 구분 버튼과 예시</b><span>작업 구분 버튼과 입력 양식 예시로 사람마다 다르던 작성 내용과 누락을 줄였습니다.</span></li>
+            </ul>
+          </article>
+          <article class="tv2-scr" data-reveal>
+            <header><i>04</i><div><h3>요청 상세</h3><p>보면서 바로 답하는 상세 화면</p></div></header>
+            <figure><img src="../assets/img/task-detail.webp" alt="요청 상세 화면" width="1920" height="1136" loading="lazy"></figure>
+            <ul>
+              <li><b>진행 타임라인</b><span>승인·검수·처리·종료 단계를 우측 타임라인으로 보여 줘, 지금 어디까지 왔는지 바로 알 수 있습니다.</span></li>
+              <li><b>고정 코멘트 패널</b><span>코멘트를 우측 패널에 고정해, 요청 내용을 보면서 승인 의견과 보완 요청에 답합니다.</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Details -->
+      <section class="tv2-sec" id="details">
+        <p class="tv2-eb">The details</p>
+        <h2>막히던 지점을 없앤 작은 결정들</h2>
+        <div class="tv2-box">
+          <p class="tv2-box__h">화면에서 보이는 것</p>
+          <ol class="tv2-rows tv2-rows--box">
+            <li><i>01</i><b>자주 찾는 업무를 위로</b><span>자주 쓰는 카테고리와 Quick 메뉴를 상단에 모아, 조직을 몰라도 바로 찾게 했습니다.</span></li>
+            <li><i>02</i><b>상세에 들어가지 않아도 보이는 상태</b><span>메인 상단 진행 상태 카드로 내 요청의 현재 상황을 바로 확인합니다.</span></li>
+            <li><i>03</i><b>긴급한 요청은 제목 앞에</b><span>긴급·점검 라벨로 관리자가 우선 처리할 요청을 한눈에 찾습니다.</span></li>
+            <li><i>04</i><b>형식을 고민하지 않는 폼</b><span>작업 구분 버튼과 입력 양식 예시로 무엇을 써야 할지 바로 알 수 있습니다.</span></li>
+            <li><i>05</i><b>공통 정보는 맨 위에</b><span>단계마다 반복되던 공통 정보를 상단에 모아 누락을 줄였습니다.</span></li>
+            <li><i>06</i><b>요청을 보면서 바로 답하기</b><span>코멘트를 우측 패널에 고정해, 내용을 보며 승인 의견과 보완 요청에 답합니다.</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Outcome -->
+      <section class="tv2-sec" id="outcome">
+        <p class="tv2-eb">The outcome</p>
+        <h2>찾고, 쓰고, 확인하는 일이 한 흐름이 됐습니다</h2>
+        <div class="tv2-ba">
+          <table>
+            <thead><tr><th></th><th>Before</th><th>After</th></tr></thead>
+            <tbody>
+              <tr><th>업무 찾기</th><td>담당 조직을 알아야 찾음</td><td>업무 기준 카테고리에서 바로</td></tr>
+              <tr><th>요청 작성</th><td>유형과 관계없이 같은 긴 폼</td><td>유형에 맞는 항목만, 단계별로</td></tr>
+              <tr><th>긴급 요청</th><td>상세에 들어가야 확인</td><td>리스트에서 라벨로 바로</td></tr>
+              <tr><th>진행 상태</th><td>상세 하단까지 스크롤</td><td>대시보드 카드 + 우측 타임라인</td></tr>
+              <tr><th>코멘트</th><td>하단에 묻혀 있음</td><td>우측 패널에 고정</td></tr>
+            </tbody>
+          </table>
+          <p class="tv2-note">기존 화면과 리뉴얼 화면을 비교한 내용입니다.</p>
+        </div>
+        <ul class="tv2-measure">
+          <li>요청 하나를 작성하는 데 걸리는 시간 (중앙값)</li>
+          <li>정보 누락으로 보완 요청이나 반려가 나오는 비율</li>
+          <li>“지금 어디까지 됐나요?” 같은 진행 상황 문의 수</li>
+        </ul>
+        <p class="tv2-note">아직 정량으로 측정하지 않았습니다. 리뉴얼 효과를 확인한다면 위 지표부터 보려고 합니다.</p>
+        <div class="tv2-res">
+          <div class="tv2-res__c"><small>Phase 02</small><b>서비스 추가에 맞춘 리뉴얼</b><p>1차 작업 이후 서비스가 추가되면서, 2차 작업에서 디자인 리뉴얼과 개선을 함께 진행했습니다.</p></div>
+          <div class="tv2-res__c"><small>After launch</small><b>Claude Code로 피드백 반영</b><p>오픈 후 사용자에게 받은 피드백을 Claude Code로 직접 개선해 업데이트에 반영했습니다.</p></div>
+        </div>
+      </section>
+
+      <!-- Components -->
+      <section class="tv2-sec" id="components">
+        <p class="tv2-eb">Components · From screens to a system</p>
+        <h2>흩어진 화면을, 하나의 시스템으로</h2>
+        <div class="tv2-cols">
+          <p>TASK는 1차 오픈 이후에도 서비스가 계속 추가됐습니다. 새 화면이 생길 때마다 버튼과 상태 표시를 다시 그리지 않도록, 화면을 더 만들기 전에 반복되는 요소부터 정리했습니다.</p>
+          <p>색과 글자, 간격 같은 기초 값을 정하고, 버튼 · 입력 · 상태 배지 · 타임라인을 크기, 유형, 상태별로 나눴습니다. 같은 상태는 어느 화면에서든 같은 색과 모양으로 보이고, 새 화면도 이 조합으로 만듭니다.</p>
+        </div>
+
+        <div class="tb-gal">
+          <!-- row 1: foundations -->
+          <div class="tb-row">
+            <article class="tb">
+              <p class="tb__path">Foundations / Color</p><h3 class="tb__t">Colors</h3>
+              <div class="tb-g"><p class="tb-g__h">Brand</p>
+                <div class="tb-sw"><i style="--c:#0a132f"><b>Navy</b>0A132F</i><i style="--c:#51a2ff"><b>Blue</b>51A2FF</i><i style="--c:#1f6ff2"><b>Action</b>1F6FF2</i><i style="--c:#1da1e6"><b>Select</b>1DA1E6</i></div></div>
+              <div class="tb-g"><p class="tb-g__h">Status</p>
+                <div class="tb-sw tb-sw--st"><i style="--c:#fff0e0;--t:#f27a1a"><b>승인</b>F27A1A</i><i style="--c:#e4efff;--t:#2f7ff5"><b>처리</b>2F7FF5</i><i style="--c:#e2f6e9;--t:#17a356"><b>검수</b>17A356</i><i style="--c:#eceef1;--t:#6b7280"><b>종료</b>6B7280</i><i style="--c:#5d6879;--t:#fff"><b>반려</b>5D6879</i><i style="--c:#ef3b2d;--t:#fff"><b>긴급</b>EF3B2D</i></div></div>
+              <div class="tb-g"><p class="tb-g__h">Neutral</p>
+                <div class="tb-sw tb-sw--n"><i style="--c:#1b1f27"><b>900</b></i><i style="--c:#4b5260"><b>700</b></i><i style="--c:#8a909c"><b>500</b></i><i style="--c:#dfe2e7;--t:#1b1f27"><b>200</b></i><i style="--c:#eceef2;--t:#1b1f27"><b>100</b></i><i style="--c:#f5f6f8;--t:#1b1f27"><b>50</b></i></div></div>
+            </article>
+            <article class="tb">
+              <p class="tb__path">Foundations / Typography</p><h3 class="tb__t">Typography</h3>
+              <div class="tb-type"><span>Ag</span><div><b>Pretendard</b><p>Regular 400 · SemiBold 600 · Bold 700</p></div></div>
+              <ul class="tb-scale">
+                <li><em>Title · 24/32 · Bold</em><span style="font-size:24px;font-weight:700">인프라 업무 요청</span></li>
+                <li><em>Section · 18/26 · Bold</em><span style="font-size:18px;font-weight:700">기본정보</span></li>
+                <li><em>Body · 14/20 · Regular</em><span style="font-size:14px">방화벽 허용 요청드립니다.</span></li>
+                <li><em>Label · 12/16 · SemiBold</em><span style="font-size:12px;font-weight:600">작업 구분 <b style="color:#ef3b2d">*</b></span></li>
+                <li><em>Caption · 11/14 · Regular</em><span style="font-size:11px;color:#8a909c">2026-11-12 14:55:10</span></li>
+              </ul>
+            </article>
+            <article class="tb">
+              <p class="tb__path">Foundations / Spacing</p><h3 class="tb__t">Spacing &amp; Radius</h3>
+              <ul class="tb-sp">
+                <li><em>space-4</em><i style="--w:4px"></i><span>4</span></li>
+                <li><em>space-8</em><i style="--w:8px"></i><span>8</span></li>
+                <li><em>space-12</em><i style="--w:12px"></i><span>12</span></li>
+                <li><em>space-16</em><i style="--w:16px"></i><span>16</span></li>
+                <li><em>space-24</em><i style="--w:24px"></i><span>24</span></li>
+                <li><em>space-32</em><i style="--w:32px"></i><span>32</span></li>
+                <li><em>space-48</em><i style="--w:48px"></i><span>48</span></li>
+              </ul>
+              <div class="tb-g"><p class="tb-g__h">Radius</p>
+                <div class="tb-rad"><figure><i style="--r:4px"></i><figcaption>4 · Tag</figcaption></figure><figure><i style="--r:6px"></i><figcaption>6 · Input</figcaption></figure><figure><i style="--r:8px"></i><figcaption>8 · Button</figcaption></figure><figure><i style="--r:10px"></i><figcaption>10 · Card</figcaption></figure><figure><i style="--r:999px"></i><figcaption>Full · Badge</figcaption></figure></div></div>
+            </article>
+          </div>
+
+          <!-- row 2: components -->
+          <div class="tb-row">
+            <article class="tb">
+              <p class="tb__path">Components / Button</p><h3 class="tb__t">Buttons</h3>
+              <div class="tb-g"><p class="tb-g__h">Sizes</p>
+                <div class="tb-cells"><figure><span class="tc-btn tc-btn--primary">업무 요청</span><figcaption>Large · 46</figcaption></figure><figure><span class="tc-btn tc-btn--dark">적용</span><figcaption>Medium · 40</figcaption></figure><figure><span class="tc-btn tc-btn--dark tc-btn--sm">적용</span><figcaption>Small · 30</figcaption></figure></div></div>
+              <div class="tb-g"><p class="tb-g__h">Types</p>
+                <div class="tb-cells"><figure><span class="tc-btn tc-btn--primary tc-btn--md"><i class="ph ph-check" aria-hidden="true"></i>요청</span><figcaption>Primary</figcaption></figure><figure><span class="tc-btn tc-btn--dark">+ 추가</span><figcaption>Dark</figcaption></figure><figure><span class="tc-btn tc-btn--line">취소</span><figcaption>Outline</figcaption></figure><figure><span class="tc-btn tc-btn--slate">반려</span><figcaption>Reject</figcaption></figure><figure><span class="tc-btn tc-btn--navy">종료</span><figcaption>Close</figcaption></figure></div></div>
+              <div class="tb-g"><p class="tb-g__h">States</p>
+                <div class="tb-cells"><figure><span class="tc-btn tc-btn--primary tc-btn--md">요청</span><figcaption>Default</figcaption></figure><figure><span class="tc-btn tc-btn--primary tc-btn--md" style="background:#1858c9">요청</span><figcaption>Hover</figcaption></figure><figure><span class="tc-btn tc-btn--primary tc-btn--md" style="background:#11429a">요청</span><figcaption>Pressed</figcaption></figure><figure><span class="tc-btn tc-btn--md" style="background:#e5e8ec;color:#aeb4bd">요청</span><figcaption>Disabled</figcaption></figure></div></div>
+              <div class="tb-g"><p class="tb-g__h">Segmented</p>
+                <div class="tb-cells tb-cells--2"><figure><span class="tc-seg"><span class="is-on">생성</span><span>수정</span><span>삭제</span></span><figcaption>작업 구분</figcaption></figure><figure><span class="tc-seg tc-seg--sm"><span class="is-on">전체</span><span>긴급</span><span>점검</span></span><figcaption>유형 필터</figcaption></figure></div></div>
+            </article>
+            <article class="tb">
+              <p class="tb__path">Components / Input</p><h3 class="tb__t">Inputs</h3>
+              <div class="tb-g"><p class="tb-g__h">Types</p>
+                <div class="tb-cells tb-cells--2"><figure><span class="tc-in"><em>제목</em><span>제목을 입력해 주세요</span></span><figcaption>Text</figcaption></figure><figure><span class="tc-in"><em>기한일</em><span class="tc-in__sel">보통<i class="ph ph-caret-down" aria-hidden="true"></i></span></span><figcaption>Select</figcaption></figure><figure><span class="tc-in"><em>작성일</em><span class="tc-in__val">2026. 11. 17.<i class="ph ph-calendar-blank" aria-hidden="true"></i></span></span><figcaption>Date</figcaption></figure><figure><span class="tc-in"><em>검색어</em><span><i class="ph ph-magnifying-glass" aria-hidden="true"></i> 검색어를 입력해주세요</span></span><figcaption>Search</figcaption></figure></div></div>
+              <div class="tb-g"><p class="tb-g__h">States</p>
+                <div class="tb-cells tb-cells--2"><figure><span class="tc-in"><em>제목</em><span>제목을 입력해 주세요</span></span><figcaption>Default</figcaption></figure><figure><span class="tc-in tc-in--focus"><em>제목</em><span class="tc-in__val">방화벽 허용 요청</span></span><figcaption>Focus</figcaption></figure><figure><span class="tc-in tc-in--error"><em>제목 <b>*</b></em><span>제목을 입력해 주세요</span><small>필수 항목입니다</small></span><figcaption>Error</figcaption></figure><figure><span class="tc-in tc-in--off"><em>담당자</em><span>- / -</span></span><figcaption>Disabled</figcaption></figure></div></div>
+              <div class="tb-g"><p class="tb-g__h">Attachment</p>
+                <div class="tb-cells tb-cells--1"><figure><span class="tc-drop2"><i class="ph ph-paperclip" aria-hidden="true"></i>이곳을 클릭하거나, 파일을 드래그해주세요</span><figcaption>File drop</figcaption></figure></div></div>
+            </article>
+            <article class="tb">
+              <p class="tb__path">Components / Tag</p><h3 class="tb__t">Status &amp; Tags</h3>
+              <div class="tb-g"><p class="tb-g__h">Status badge</p>
+                <div class="tb-cells tb-cells--3"><figure><span class="tc-st tc-st--approve">승인중</span><figcaption>Approve</figcaption></figure><figure><span class="tc-st tc-st--doing">처리중</span><figcaption>In progress</figcaption></figure><figure><span class="tc-st tc-st--review">검수중</span><figcaption>Review</figcaption></figure><figure><span class="tc-st tc-st--done">종료</span><figcaption>Done</figcaption></figure><figure><span class="tc-st tc-st--reject">반려</span><figcaption>Rejected</figcaption></figure><figure><span class="tc-txt">처리 대기</span><figcaption>Inline text</figcaption></figure></div></div>
+              <div class="tb-g"><p class="tb-g__h">Priority</p>
+                <div class="tb-cells tb-cells--3"><figure><span class="tc-pr tc-pr--urgent">+ 긴급</span><figcaption>Urgent</figcaption></figure><figure><span class="tc-pr tc-pr--check">점검</span><figcaption>Check</figcaption></figure><figure><span class="tc-pr tc-pr--normal">보통</span><figcaption>Normal</figcaption></figure></div></div>
+              <div class="tb-g"><p class="tb-g__h">Chips</p>
+                <div class="tb-cells tb-cells--3"><figure><span class="tc-chip">방화벽<i class="ph ph-x-circle" aria-hidden="true"></i></span><figcaption>Removable</figcaption></figure><figure><span class="tc-chip tc-chip--cat">DNS</span><figcaption>Category</figcaption></figure><figure><span class="tc-chip tc-chip--count">카운트 <b>83,312</b>건</span><figcaption>Count</figcaption></figure></div></div>
+            </article>
+          </div>
+
+          <!-- row 3: patterns -->
+          <div class="tb-row">
+            <article class="tb tb--pad0">
+              <p class="tb__path">Patterns / Navigation</p><h3 class="tb__t">Side navigation</h3>
+              <div class="tb-nav">
+                <div class="tb-nav__top"><b>TASK</b><i class="ph ph-house" aria-hidden="true"></i></div>
+                <p class="tb-nav__all">전체 카테고리 보기 ›</p>
+                <span class="tb-nav__cta"><i class="ph ph-check" aria-hidden="true"></i>업무 요청</span>
+                <p class="tb-nav__h">모아보기</p>
+                <a><i class="ph ph-list-bullets" aria-hidden="true"></i>전체 업무 요청</a><a class="is-on"><i class="ph ph-rows" aria-hidden="true"></i>나의 업무 요청</a><a><i class="ph ph-users" aria-hidden="true"></i>팀 구성원 업무 요청</a>
+                <p class="tb-nav__h">관리자</p>
+                <a><i class="ph ph-list-checks" aria-hidden="true"></i>나의 업무 처리</a><a><i class="ph ph-user-list" aria-hidden="true"></i>팀별 업무 처리</a>
+                <div class="tb-nav__sub"><a>DB팀</a><a>시스템팀</a><a>플랫폼개발팀</a></div>
+              </div>
+            </article>
+            <article class="tb">
+              <p class="tb__path">Patterns / Timeline</p><h3 class="tb__t">Progress timeline</h3>
+              <ol class="tc-tl">
+                <li class="is-done"><b>요청</b><em>완료</em><span>요청자 (개발팀) · 2026-11-12 14:55</span></li>
+                <li class="is-done"><b>승인</b><em>완료</em><span>승인자 (정보보안실) · 2026-11-12 15:02</span></li>
+                <li class="is-now"><b>검수</b><em>대기</em><span>검수자 (담당팀)</span></li>
+                <li><b>처리</b><span>- (담당팀)</span></li>
+                <li><b>종료</b></li>
+              </ol>
+              <div class="tb-cmt"><p><i class="ph ph-chat-circle-text" aria-hidden="true"></i>comment</p><div><b>담당자 · 26-11-12 14:57</b><span>[검토 결과] 특이사항 없음</span></div><span class="tb-cmt__in">댓글을 입력해주세요</span></div>
+            </article>
+            <article class="tb">
+              <p class="tb__path">Patterns / Card</p><h3 class="tb__t">Request card</h3>
+              <div class="tb-g"><p class="tb-g__h">States</p>
+                <div class="tb-cards">
+                  <div class="tc-card"><p><span>웹 서비스 권한</span><span>2026-03-09</span></p><b>웹매니저툴 권한 요청 드립니다.</b><p class="tc-card__ft"><span>처리중 2/4</span><span><i class="ph ph-chat-circle" aria-hidden="true"></i> 1</span></p><i class="tc-bar" style="--p:50%;--b:#2f7ff5"></i></div>
+                  <div class="tc-card"><p><span>GCP 계정 생성/삭제</span><span>2026-04-22</span></p><b>GCP 계정 신청드립니다.</b><p class="tc-card__ft"><span>종료 5/5</span><span><i class="ph ph-chat-circle" aria-hidden="true"></i> 0</span></p><i class="tc-bar" style="--p:100%"></i></div>
+                  <div class="tc-card tc-card--off"><p><span>SYSTEM TASK</span><span>2022-04-28</span></p><b>SVN 방화벽 요청 드립니다.</b><p class="tc-card__ft"><span>반려 3/3</span><span><i class="ph ph-chat-circle" aria-hidden="true"></i> 1</span></p><i class="tc-bar" style="--p:100%;--b:#c5cad1"></i></div>
+                </div></div>
+            </article>
+          </div>
+        </div>
+        <p class="tv2-note">실제 TASK 화면에서 반복되는 요소를 보드로 다시 정리했습니다. 색상값은 화면 기준 근사값이고, 이름과 문구는 예시입니다.</p>
+      </section>
+
+      <!-- Design system -->
+      <section class="tv2-sec" id="system">
+        <p class="tv2-eb">Design system</p>
+        <h2>상태가 먼저 읽히는 차분한 톤</h2>
+        <div class="tv2-sys">
+          <ul class="tv2-sw">
+            <li style="--c:#0a132f"><b>Dark Navy</b><span>#0A132F</span></li>
+            <li style="--c:#51a2ff"><b>Blue</b><span>#51A2FF</span></li>
+            <li style="--c:#f0f2f5" class="is-light"><b>Light Gray</b><span>#F0F2F5</span></li>
+            <li style="--c:#ffffff" class="is-light"><b>White</b><span>#FFFFFF</span></li>
+          </ul>
+          <div class="tv2-type"><span class="tv2-type__aa">Aa</span><div><b>Pretendard</b><p>Request Simply · Track Clearly · Work Seamlessly</p></div></div>
+        </div>
+      </section>
+
+      <!-- What's next -->
+      <section class="tv2-sec" id="next">
+        <p class="tv2-eb">What’s next</p>
+        <h2>다음에 이어 갈 것</h2>
+        <div class="tv2-park">
+          <article><span class="tv2-tag tv2-tag--g">다음 이터레이션</span><b>자주 쓰는 업무를 사람마다 다르게</b><p>지금의 Quick 메뉴는 모두에게 같습니다. 요청 기록을 기준으로 자주 쓰는 업무를 위에 보여 주는 방식을 검토합니다.</p></article>
+          <article><span class="tv2-tag tv2-tag--v">탐색할 아이디어</span><b>AI 어시스턴트로 요청 유형 안내</b><p>대시보드의 AI 어시스턴트를 요청 작성과 이어, 하고 싶은 일을 문장으로 쓰면 맞는 카테고리와 항목을 안내합니다.</p></article>
+          <article><span class="tv2-tag tv2-tag--y">만들기 전에</span><b>두 역할의 의견을 다시 듣기</b><p>‘의견 보내기’로 들어온 피드백을 요청자와 처리 담당자로 나눠 정리하고, 다음 작업의 우선순위를 정합니다.</p></article>
+        </div>
+      </section>
+
+      <!-- Next case -->
+      <a class="tv2-next" href="../work/neople-developers.html">
+        <div><small>Next case study · 02</small><b>Neople Developers</b><p>던전앤파이터 · 사이퍼즈 오픈 API 개발자 포털 리뉴얼. 디자인 시스템을 Claude Code에 연결해 화면을 구현했습니다.</p></div>
+        <img src="../assets/img/showcase/nd.jpg" alt="" loading="lazy">
+      </a>
+      <a class="tv2-back" href="../index.html#work"><i class="ph ph-arrow-left" aria-hidden="true"></i>전체 작업 보기</a>
+    </div>
+  </div>
+</main>
+
+<!-- @footer -->
+<footer class="foot" id="contact">
+  <p class="foot__shout"><span class="foot__shout-1" data-reveal>잘할 자신 있습니다.</span><span class="foot__shout-2 d2" data-reveal>진짜로요.</span></p>
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <p class="foot__clock"><span data-clock>--:--</span> · Jeju, Korea</p>
+        <h2 class="foot__tag" data-reveal>기획부터 QA까지 책임지는 8년차 UI/UX 디자이너입니다.<br>함께 성장할 팀을 찾고 있어요. 편하게 연락 주세요.</h2>
+        <a class="foot__cta" href="mailto:danbi960214@gmail.com" data-reveal><i class="ph ph-plus" aria-hidden="true"></i>Get in touch</a>
+      </div>
+      <div class="foot__col" data-reveal><h3>Explore</h3><a href="../index.html">Home</a><a href="../index.html#work">Work</a><a href="../about.html">About</a></div>
+      <div class="foot__col" data-reveal><h3>Case study</h3><a href="../work/task.html">업무 요청 시스템</a><a href="../work/neople-developers.html">Neople Developers</a><a href="../work/dnf-cms.html">던파 유니버스 CMS</a><a href="../work/media-insight.html">Media Insight</a><a href="../work/cyphers.html">사이퍼즈 프로모션 배너</a></div>
+    </div>
+    <div class="foot__bottom"><span>© 2026 Park Danbi.<br>All rights reserved.</span><span><a href="mailto:danbi960214@gmail.com">danbi960214@gmail.com</a></span></div>
+  </div>
+</footer>
+<!-- @end footer -->
+<script src="../assets/js/lenis.min.js"></script><script src="../assets/js/main.js?v=menuv2-20261214c"></script>
+<script src="../assets/js/task-v2.js?v=tv2-20261214b"></script>
+<script src="../assets/js/scroll-blur.js?v=blur-20261123b"></script>
+<script src="../assets/js/office-guide.js?v=guide-20261130a" data-root="../"></script>
+<script data-goatcounter="https://danb2512.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="../assets/js/soft-br.js?v=br-20261130a"></script>
+<script src="../assets/js/read-progress.js?v=read-20261130a"></script>
+</body>
+</html>
