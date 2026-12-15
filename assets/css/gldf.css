@@ -91,3 +91,28 @@
   .gl-flow li+li::before{width:14px}
   .gl-map section,.gl-dec li,.gl-rule{padding:22px}
 }
+
+/* animated stages: popups / toast play over the real screen while in view */
+.gl-scr{position:relative;overflow:hidden}
+.gl-dim{position:absolute;inset:0;background:rgba(0,0,0,.42);opacity:0;animation:glDim 4s infinite both paused}
+.gl-shot .gl-pop{position:absolute;left:50%;top:50%;width:var(--w);height:auto!important;border-radius:6px;box-shadow:0 24px 60px -10px rgba(0,0,0,.45);opacity:0;transform:translate(-50%,-46%) scale(.96);animation:glPop 12s calc(var(--i)*4s) infinite both paused}
+.gl-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 0;padding:0;list-style:none}
+.gl-steps li{position:relative;padding:20px 22px 22px;border-radius:16px;background:var(--dkc);opacity:.4;animation:glStep 12s calc(var(--i)*4s) infinite both paused}
+.gl-steps li::before{content:"";position:absolute;left:22px;right:22px;top:0;height:2px;border-radius:2px;background:var(--ac);transform:scaleX(0);transform-origin:left;animation:glBar 12s calc(var(--i)*4s) infinite both paused}
+.gl-steps b{display:block;font-size:16px;font-weight:700}
+.gl-steps span{display:block;margin-top:8px;font-size:13px;line-height:1.7;color:#c4c4ca}
+.gl-shot .gl-toast{position:absolute;left:50%;top:94.72%;width:29.69%;height:auto!important;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;transform:translate(-50%,160%);animation:glToast 8s infinite both paused}
+.gl-cap{margin-top:12px!important;font-size:13px;font-weight:600;color:var(--dmut)}
+.is-play .gl-dim,.is-play .gl-pop,.is-play .gl-steps li,.is-play .gl-steps li::before,.is-play .gl-toast{animation-play-state:running}
+@keyframes glDim{0%{opacity:0}9%,84%{opacity:1}94.5%,100%{opacity:0}}
+@keyframes glPop{0%{opacity:0;transform:translate(-50%,-46%) scale(.96)}3%,28%{opacity:1;transform:translate(-50%,-50%) scale(1)}31.5%,100%{opacity:0;transform:translate(-50%,-50%) scale(.98)}}
+@keyframes glStep{0%{opacity:.4}3%,28%{opacity:1}31.5%,100%{opacity:.4}}
+@keyframes glBar{0%{transform:scaleX(0)}31.5%{transform:scaleX(1)}31.6%,100%{transform:scaleX(0)}}
+@keyframes glToast{0%{opacity:0;transform:translate(-50%,160%)}5%,67%{opacity:1;transform:translate(-50%,0)}73%,100%{opacity:0;transform:translate(-50%,0)}}
+@media (max-width:820px){.gl-steps{grid-template-columns:1fr;gap:10px}.gl-steps li{padding:16px 18px}.gl-pop{border-radius:3px}}
+@media (prefers-reduced-motion:reduce){
+  .gl-dim,.gl-pop,.gl-steps li,.gl-steps li::before,.gl-toast{animation:none}
+  .gl-dim,.gl-steps li{opacity:1}
+  .gl-pop:nth-of-type(2){opacity:1;transform:translate(-50%,-50%)}
+  .gl-toast{opacity:1;transform:translate(-50%,0)}
+}

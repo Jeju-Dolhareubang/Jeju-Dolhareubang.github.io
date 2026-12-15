@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="../assets/vendor/phosphor/style.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=menuv2-20261214">
 <link rel="stylesheet" href="../assets/css/task-v2b.css?v=tk2-20261215d">
-<link rel="stylesheet" href="../assets/css/gldf.css?v=gl-20261215b">
+<link rel="stylesheet" href="../assets/css/gldf.css?v=gl-20261215d">
 <meta name="robots" content="noindex">
 <!-- Vercel Web Analytics: loaded only on the Vercel deployment (the path does not exist on GitHub Pages or locally) -->
 <script>
@@ -101,49 +101,49 @@
     <section class="tk-w tk-ov">
       <p class="tk-ov__h">웹매니저툴 · 점검 메뉴</p>
       <div class="tk-ov__b">
-        <p><b>GLDF 웹매니저툴</b>은 글로벌 던전앤파이터의 홈페이지와 런처를 운영하는 사내 관리 도구예요. 그중 <b>점검</b> 메뉴는 게임 점검 일정을 등록하고, 런처와 웹 점검 페이지에 나갈 공지를 관리하고, 오픈 직후 유저가 정상적으로 들어오는지 확인하는 곳이에요.</p>
-        <p>점검은 시간과 공지가 한 번만 어긋나도 해외 유저 전체가 영향을 받아요. 그래서 <b>시간대를 헷갈리지 않게</b>, <b>지금 어떤 상태인지 한눈에</b>, <b>오픈 후 이상이 있으면 바로 알 수 있게</b> 두 화면(점검 스케줄 · 점검 현황)을 기획하고 디자인했어요.</p>
+        <p><b>GLDF 웹매니저툴</b>은 글로벌 던전앤파이터의 홈페이지와 런처를 운영하는 사내 관리 도구입니다. 그중 <b>점검</b> 메뉴는 게임 점검 일정을 등록하고, 런처와 웹 점검 페이지에 나갈 공지를 관리하고, 오픈 직후 유저가 정상적으로 들어오는지 확인하는 곳입니다.</p>
+        <p>점검은 시간과 공지가 한 번만 어긋나도 해외 유저 전체가 영향을 받습니다. 그래서 <b>시간대를 헷갈리지 않게</b>, <b>지금 어떤 상태인지 한눈에</b>, <b>오픈 후 이상이 있으면 바로 알 수 있게</b> 두 화면(점검 스케줄 · 점검 현황)을 기획하고 디자인했습니다.</p>
       </div>
     </section>
 
     <!-- Common rules -->
     <section class="tk-w tk-sec">
-      <div class="tk-head"><h2>먼저 규칙부터 정했어요</h2><p class="tk-src">화면 기획서 · 공통 규칙</p></div>
+      <div class="tk-head"><h2>먼저 규칙부터 정했습니다</h2><p class="tk-src">화면 기획서 · 공통 규칙</p></div>
       <div class="gl-rules">
         <article class="gl-rule gl-rule--wide">
           <p class="gl-rule__k"><i class="ph ph-flow-arrow" aria-hidden="true"></i>상태 흐름</p>
-          <h3>점검은 세 단계로만 움직여요</h3>
+          <h3>점검은 세 단계로만 움직입니다</h3>
           <ol class="gl-flow">
             <li><span class="gl-chip">예정</span></li>
             <li><span class="gl-chip gl-chip--or">점검 중</span></li>
             <li><span class="gl-chip gl-chip--ok">완료 (오픈)</span></li>
           </ol>
-          <p class="gl-flow__del">예정이나 점검 중에 지우면 <span class="gl-chip gl-chip--bad" style="padding:3px 10px;font-size:12px">삭제</span> 상태가 돼요. 완료와 삭제는 기록이 사라지지 않고 <b>이력 탭</b>으로 옮겨져요.</p>
+          <p class="gl-flow__del">예정이나 점검 중에 지우면 <span class="gl-chip gl-chip--bad" style="padding:3px 10px;font-size:12px">삭제</span> 상태가 됩니다. 완료와 삭제는 기록이 사라지지 않고 <b>이력 탭</b>으로 옮겨집니다.</p>
         </article>
         <article class="gl-rule">
           <p class="gl-rule__k"><i class="ph ph-globe-hemisphere-east" aria-hidden="true"></i>시간대</p>
           <h3>입력은 KST, 저장은 UTC</h3>
-          <p>운영자는 익숙한 <b>KST</b>로 입력하고, 서버에는 <b>UTC</b>로 저장해요. 목록에는 KST와 UTC를 두 줄로 함께 보여 줘서 해외 담당자와 시간을 맞출 때 다시 계산하지 않아도 돼요.</p>
+          <p>운영자는 익숙한 <b>KST</b>로 입력하고, 서버에는 <b>UTC</b>로 저장합니다. 목록에는 KST와 UTC를 두 줄로 함께 보여 줘서 해외 담당자와 시간을 맞출 때 다시 계산하지 않아도 됩니다.</p>
         </article>
         <article class="gl-rule">
           <p class="gl-rule__k"><i class="ph ph-lock-open" aria-hidden="true"></i>오픈</p>
           <h3>종료 시각에 자동 오픈</h3>
-          <p>종료 시각이 되면 자동으로 열리고, 일찍 끝나면 <b>오픈 버튼</b>으로 먼저 열 수 있어요. 단, 시작 후 <b>10분</b>이 지나야 버튼이 켜져요.</p>
+          <p>종료 시각이 되면 자동으로 열리고, 일찍 끝나면 <b>오픈 버튼</b>으로 먼저 열 수 있습니다. 단, 시작 후 <b>10분</b>이 지나야 버튼이 켜집니다.</p>
         </article>
         <article class="gl-rule">
           <p class="gl-rule__k"><i class="ph ph-megaphone" aria-hidden="true"></i>공지</p>
           <h3>런처와 웹에 같은 공지</h3>
-          <p>등록한 공지는 <b>런처</b>와 <b>웹 점검 페이지</b>에 함께 나가요. 점검 시작부터 오픈까지 노출되고, 수정하면 바로 반영, 오픈하거나 삭제하면 내려가요.</p>
+          <p>등록한 공지는 <b>런처</b>와 <b>웹 점검 페이지</b>에 함께 나갑니다. 점검 시작부터 오픈까지 노출되고, 수정하면 바로 반영, 오픈하거나 삭제하면 내려갑니다.</p>
         </article>
         <article class="gl-rule">
           <p class="gl-rule__k"><i class="ph ph-squares-four" aria-hidden="true"></i>점검 대상</p>
-          <h3>멈추는 범위를 골라요</h3>
-          <p><b>LAUNCHER · WEB · MEMBER · BILLING</b> 중 여러 개를 고를 수 있어요. 목록과 상세에서 같은 칩으로 보여 줘요.</p>
+          <h3>멈추는 범위를 고릅니다</h3>
+          <p><b>LAUNCHER · WEB · MEMBER · BILLING</b> 중 여러 개를 고를 수 있습니다. 목록과 상세에서 같은 칩으로 보여 줍니다.</p>
         </article>
         <article class="gl-rule gl-rule--full">
           <p class="gl-rule__k"><i class="ph ph-game-controller" aria-hidden="true"></i>인게임 공지</p>
-          <h3>게임 안 공지는 정해진 순서로 나가요</h3>
-          <p>인게임 공지는 웹매니저에서 입력하지 않고, 아래 순서로 정해진 문구가 나가요. 지금은 수동으로 보내고, 서버팀과 자동화를 준비하고 있어요.</p>
+          <h3>게임 안 공지는 정해진 순서로 나갑니다</h3>
+          <p>인게임 공지는 웹매니저에서 입력하지 않고, 아래 순서로 정해진 문구가 나갑니다. 지금은 수동으로 보내고, 서버팀과 자동화를 준비하고 있습니다.</p>
           <ol class="gl-seq">
             <li><b>종료 10분 전</b><span>고정 안내 문구</span></li>
             <li><b>1분마다</b><span>카운트다운 (9분 → 1분)</span></li>
@@ -155,7 +155,7 @@
 
     <!-- Screen map -->
     <section class="tk-w tk-sec">
-      <div class="tk-head"><h2>두 화면으로 나눴어요</h2><p class="tk-src">LNB · 점검 메뉴</p></div>
+      <div class="tk-head"><h2>두 화면으로 나눴습니다</h2><p class="tk-src">LNB · 점검 메뉴</p></div>
       <div class="gl-map">
         <section>
           <h3>점검 스케줄 <small>페이지</small></h3>
@@ -187,83 +187,74 @@
   <div class="tk-dark">
 
     <section class="tk-w tk-sec">
-      <div class="tk-head"><h2>점검 스케줄</h2><p class="tk-sub">지금 진행 중인 점검이 가장 위에, 다음 점검이 그 아래에 오도록 배치했어요.</p></div>
+      <div class="tk-head"><h2>점검 스케줄</h2><p class="tk-sub">지금 진행 중인 점검이 가장 위에, 다음 점검이 그 아래에 오도록 배치했습니다.</p></div>
 
       <article class="tk-feat">
-        <header><i>01</i><div><h3>지금 점검 중이라면, 그것부터</h3><p>진행 중인 점검은 목록과 분리해 맨 위 카드로 보여 줘요.</p></div></header>
+        <header><i>01</i><div><h3>지금 점검 중이라면, 그것부터</h3><p>진행 중인 점검은 목록과 분리해 맨 위 카드로 보여 줍니다.</p></div></header>
         <figure class="gl-shot"><div class="gl-shot__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../assets/img/gldf/schedule.jpg" alt="점검 중 상태의 점검 스케줄 화면" width="1920" height="1080" loading="lazy"></figure>
         <ul class="tk-pts">
-          <li><b>진행 막대</b><span>시작 시각과 자동 오픈 예정 시각 사이에 경과 시간과 오픈까지 남은 시간을 함께 보여 줘요.</span></li>
-          <li><b>10분 잠금 오픈 버튼</b><span>시작 후 10분 동안은 버튼이 잠기고 “HH:mm부터 오픈 가능 · mm:ss 남음”으로 이유를 알려 줘요.</span></li>
-          <li><b>공지 노출 상태</b><span>“런처 · 웹 점검 페이지 노출 중”과 공지 보기를 카드 안에 두어 지금 나가는 문구를 바로 확인해요.</span></li>
-          <li><b>다음 점검 표시</b><span>가장 가까운 예정 점검에 파란 막대와 “다음 점검 · 6일 14시간 후”를 붙였어요.</span></li>
+          <li><b>진행 막대</b><span>시작 시각과 자동 오픈 예정 시각 사이에 경과 시간과 오픈까지 남은 시간을 함께 보여 줍니다.</span></li>
+          <li><b>10분 잠금 오픈 버튼</b><span>시작 후 10분 동안은 버튼이 잠기고 “HH:mm부터 오픈 가능 · mm:ss 남음”으로 이유를 알려 줍니다.</span></li>
+          <li><b>공지 노출 상태</b><span>“런처 · 웹 점검 페이지 노출 중”과 공지 보기를 카드 안에 두어 지금 나가는 문구를 바로 확인합니다.</span></li>
+          <li><b>다음 점검 표시</b><span>가장 가까운 예정 점검에 파란 막대와 “다음 점검 · 6일 14시간 후”를 붙였습니다.</span></li>
         </ul>
       </article>
 
       <article class="tk-feat">
-        <header><i>02</i><div><h3>점검이 없을 때와, 자동으로 열렸을 때</h3><p>점검이 없으면 카드를 줄이고, 자동 오픈은 알림으로 알려 줘요.</p></div></header>
-        <div class="tk-feat__pair">
-          <figure><div class="gl-shot"><div class="gl-shot__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../assets/img/gldf/none.jpg" alt="진행 중인 점검이 없을 때의 점검 스케줄" width="1920" height="1080" loading="lazy"></div><figcaption>점검 없음 · 최근 오픈 No.390과 점검 현황 보기</figcaption></figure>
-          <figure><div class="gl-shot"><div class="gl-shot__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../assets/img/gldf/toast.jpg" alt="자동 오픈 알림이 뜬 점검 스케줄" width="1920" height="1080" loading="lazy"></div><figcaption>자동 오픈 알림 · 5초 노출, 점검 현황으로 바로 이동</figcaption></figure>
-        </div>
+        <header><i>02</i><div><h3>점검이 없을 때와, 자동으로 열렸을 때</h3><p>점검이 없으면 카드를 줄이고, 자동 오픈은 알림으로 알려 줍니다.</p></div></header>
+        <figure class="gl-shot gl-tst" data-stage><div class="gl-shot__bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="gl-scr"><img src="../assets/img/gldf/none.jpg" alt="진행 중인 점검이 없을 때의 점검 스케줄" width="1920" height="1080" loading="lazy"><img class="gl-toast" src="../assets/img/gldf/toastbar.jpg" alt="자동 오픈 알림: No. 390 점검이 종료 시각에 자동 오픈되었습니다 · 점검방에 오픈 공지됨 · 점검 현황 보기" width="570" height="50" loading="lazy"></div></figure>
+        <p class="gl-cap">점검 없음 상태 · 종료 시각이 되면 아래에서 자동 오픈 알림이 올라와 5초 동안 머뭅니다.</p>
         <ul class="tk-pts">
-          <li><b>오픈 다음 할 일로 연결</b><span>자동 오픈 알림과 점검 없음 카드 모두 “점검 현황 보기”로 이어져, 오픈 직후 유입 확인까지 흐름이 끊기지 않아요.</span></li>
-          <li><b>결과를 문장으로</b><span>수정 저장은 “종료 시각을 16:43으로 바꿨습니다 (1시간 연장)”, 삭제는 “이력 탭에 ‘삭제’로 남습니다”처럼 무엇이 바뀌었는지 알려 줘요.</span></li>
+          <li><b>오픈 다음 할 일로 연결</b><span>자동 오픈 알림과 점검 없음 카드 모두 “점검 현황 보기”로 이어져, 오픈 직후 유입 확인까지 흐름이 끊기지 않습니다.</span></li>
+          <li><b>결과를 문장으로</b><span>수정 저장은 “종료 시각을 16:43으로 바꿨습니다 (1시간 연장)”, 삭제는 “이력 탭에 ‘삭제’로 남습니다”처럼 무엇이 바뀌었는지 알려 줍니다.</span></li>
         </ul>
       </article>
 
       <article class="tk-feat">
-        <header><i>03</i><div><h3>지운 점검도 기록으로 남겨요</h3><p>이력 탭은 완료와 삭제를 색으로 나누고, 상세 보기만 열어 둬요.</p></div></header>
+        <header><i>03</i><div><h3>지운 점검도 기록으로 남깁니다</h3><p>이력 탭은 완료와 삭제를 색으로 나누고, 상세 보기만 열어 둡니다.</p></div></header>
         <figure class="gl-shot"><div class="gl-shot__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../assets/img/gldf/history.jpg" alt="점검 스케줄 이력 탭" width="1920" height="1080" loading="lazy"></figure>
         <ul class="tk-pts">
-          <li><b>완료 · 삭제 구분</b><span><span class="gl-chip gl-chip--ok" style="padding:2px 8px;font-size:11px">완료</span>는 초록 배지, <span class="gl-chip gl-chip--bad" style="padding:2px 8px;font-size:11px">삭제</span>는 빨간 테두리로 나눴어요.</span></li>
-          <li><b>실제로 끝난 시각</b><span>예정 종료 대신 ‘완료 · 삭제 시각’ 열을 두어, 연장되거나 일찍 열린 점검도 실제 시간으로 남겨요.</span></li>
+          <li><b>완료 · 삭제 구분</b><span><span class="gl-chip gl-chip--ok" style="padding:2px 8px;font-size:11px">완료</span>는 초록 배지, <span class="gl-chip gl-chip--bad" style="padding:2px 8px;font-size:11px">삭제</span>는 빨간 테두리로 나눴습니다.</span></li>
+          <li><b>실제로 끝난 시각</b><span>예정 종료 대신 ‘완료 · 삭제 시각’ 열을 두어, 연장되거나 일찍 열린 점검도 실제 시간으로 남깁니다.</span></li>
         </ul>
       </article>
     </section>
 
     <!-- Popups -->
     <section class="tk-w tk-sec">
-      <div class="tk-head"><h2>등록과 수정</h2><p class="tk-sub">공지 문구를 매번 새로 쓰지 않도록, 시간만 고르면 공지가 따라 바뀌게 했어요.</p></div>
-      <div class="gl-dlgs">
-        <figure class="gl-dlg"><img src="../assets/img/gldf/register.jpg" alt="점검 등록 팝업" width="760" height="658" loading="lazy"><figcaption><b>점검 등록</b>유형(정기 / 임시)에 따라 영문 공지 템플릿이 채워지고, 시간을 바꾸면 UTC · KST · PDT · EDT 시각이 함께 바뀌어요. 서머타임이 아닐 때는 PST · EST로 바뀌어요.</figcaption></figure>
-        <figure class="gl-dlg"><img src="../assets/img/gldf/editlive.jpg" alt="점검 중 수정 팝업" width="720" height="691" loading="lazy"><figcaption><b>점검 중 수정</b>시작 시각과 대상은 잠그고 종료 시각만 열었어요. +30분 · +1시간 · +2시간 칩으로 연장하고, 바뀐 공지 시각은 파란색으로 표시해요.</figcaption></figure>
-      </div>
+      <div class="tk-head"><h2>등록과 수정</h2><p class="tk-sub">공지 문구를 매번 새로 쓰지 않도록, 시간만 고르면 공지가 따라 바뀌게 했습니다.</p></div>
+        <div class="gl-stage" data-stage>
+          <figure class="gl-shot"><div class="gl-shot__bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="gl-scr"><img src="../assets/img/gldf/schedule.jpg" alt="점검 스케줄 화면" width="1920" height="1080" loading="lazy"><i class="gl-dim" aria-hidden="true"></i><img class="gl-pop" src="../assets/img/gldf/register.jpg" alt="점검 등록 팝업" width="760" height="658" loading="lazy" style="--w:39.58%;--i:0"><img class="gl-pop" src="../assets/img/gldf/timeset.jpg" alt="시간 설정 팝업" width="720" height="579" loading="lazy" style="--w:37.50%;--i:1"><img class="gl-pop" src="../assets/img/gldf/editlive.jpg" alt="점검 중 수정 팝업" width="720" height="691" loading="lazy" style="--w:37.50%;--i:2"></div></figure>
+          <ol class="gl-steps"><li style="--i:0"><b>점검 등록</b><span>유형(정기 / 임시)에 따라 영문 공지 템플릿이 채워지고, 시간을 바꾸면 UTC · KST · PDT · EDT 시각이 함께 바뀝니다. 서머타임이 아닐 때는 PST · EST로 바뀝니다.</span></li><li style="--i:1"><b>시간 설정</b><span>날짜와 시각을 KST로 고르고, 위에 저장될 UTC 값을 함께 보여 줍니다.</span></li><li style="--i:2"><b>점검 중 수정</b><span>시작 시각과 대상은 잠그고 종료 시각만 열었습니다. +30분 · +1시간 · +2시간 칩으로 연장하고, 바뀐 공지 시각은 파란색으로 표시합니다.</span></li></ol>
+        </div>
       <ul class="tk-pts">
-        <li><b>KST로 입력, UTC 미리보기</b><span>입력란 아래에 “UTC 07:27 ~ 12:27 로 저장”을 보여 줘 저장될 값을 바로 확인해요.</span></li>
-        <li><b>점검 중엔 바꿀 수 있는 것만</b><span>이미 나간 시작 시각과 대상은 고칠 수 없게 하고, 그 이유를 입력란 아래에 적었어요.</span></li>
-        <li><b>저장하면 바로 반영</b><span>점검 중 수정은 런처와 웹 점검 페이지에 즉시 반영된다고 미리 알려 줘요.</span></li>
+        <li><b>KST로 입력, UTC 미리보기</b><span>입력란 아래에 “UTC 07:27 ~ 12:27 로 저장”을 보여 줘 저장될 값을 바로 확인합니다.</span></li>
+        <li><b>점검 중엔 바꿀 수 있는 것만</b><span>이미 나간 시작 시각과 대상은 고칠 수 없게 하고, 그 이유를 입력란 아래에 적었습니다.</span></li>
+        <li><b>저장하면 바로 반영</b><span>점검 중 수정은 런처와 웹 점검 페이지에 즉시 반영된다고 미리 알려 줍니다.</span></li>
       </ul>
     </section>
 
     <section class="tk-w tk-sec">
-      <div class="tk-head"><h2>되돌리기 어려운 동작은 한 번 더</h2><p class="tk-sub">확인 창에는 “정말요?” 대신 결과를 적었어요.</p></div>
-      <div class="gl-dlgs">
-        <figure class="gl-dlg"><img src="../assets/img/gldf/detail.jpg" alt="점검 상세 팝업" width="760" height="691" loading="lazy"><figcaption><b>점검 상세</b>시작 · 종료(KST / UTC), 대상, 공지 전문과 노출 상태, 인게임 공지 순서까지 한 창에서 확인해요.</figcaption></figure>
-        <div class="gl-dlg gl-dlg--s">
-          <div class="gl-dlg__stack">
-            <img src="../assets/img/gldf/openconfirm.jpg" alt="바로 오픈 확인 창" width="440" height="183" loading="lazy">
-            <img src="../assets/img/gldf/delconfirm.jpg" alt="점검 삭제 확인 창" width="440" height="183" loading="lazy">
-            <img src="../assets/img/gldf/timeset.jpg" alt="날짜와 시간 선택 창" width="720" height="579" loading="lazy">
-          </div>
-          <p class="gl-dlg__cap" style="margin-top:18px;font-size:13px;line-height:1.7;color:var(--dmut)"><b style="display:block;margin-bottom:4px;font-size:15px;color:#f4f4f5">확인 창 · 시간 선택</b>바로 오픈은 “예정 종료 15:43보다 1시간 2분 일찍 열립니다”, 삭제는 “이력 탭에 ‘삭제’로 남습니다”처럼 누르면 어떻게 되는지 알려 줘요.</p>
+      <div class="tk-head"><h2>되돌리기 어려운 동작은 한 번 더</h2><p class="tk-sub">확인 창에는 “정말요?” 대신 결과를 적었습니다.</p></div>
+        <div class="gl-stage" data-stage>
+          <figure class="gl-shot"><div class="gl-shot__bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="gl-scr"><img src="../assets/img/gldf/schedule.jpg" alt="점검 스케줄 화면" width="1920" height="1080" loading="lazy"><i class="gl-dim" aria-hidden="true"></i><img class="gl-pop" src="../assets/img/gldf/openconfirm.jpg" alt="바로 오픈 확인 창" width="440" height="183" loading="lazy" style="--w:22.92%;--i:0"><img class="gl-pop" src="../assets/img/gldf/delconfirm.jpg" alt="점검 삭제 확인 창" width="440" height="183" loading="lazy" style="--w:22.92%;--i:1"><img class="gl-pop" src="../assets/img/gldf/detail.jpg" alt="점검 상세 팝업" width="760" height="691" loading="lazy" style="--w:39.58%;--i:2"></div></figure>
+          <ol class="gl-steps"><li style="--i:0"><b>바로 오픈</b><span>“예정 종료 15:43보다 1시간 2분 일찍 열립니다”처럼 누르면 무엇이 달라지는지 알려 줍니다.</span></li><li style="--i:1"><b>점검 삭제</b><span>“삭제한 점검은 이력 탭에 ‘삭제’로 남습니다”로 기록이 사라지지 않음을 먼저 말합니다.</span></li><li style="--i:2"><b>점검 상세</b><span>시작 · 종료(KST / UTC), 대상, 공지 전문과 노출 상태, 인게임 공지 순서까지 한 창에서 확인합니다.</span></li></ol>
         </div>
-      </div>
     </section>
 
     <!-- Status -->
     <section class="tk-w tk-sec">
-      <div class="tk-head"><h2>점검 현황</h2><p class="tk-sub">오픈했다고 끝이 아니에요. 유저가 실제로 들어오는지까지 확인해야 점검이 끝나요.</p></div>
+      <div class="tk-head"><h2>점검 현황</h2><p class="tk-sub">오픈했다고 끝이 아닙니다. 유저가 실제로 들어오는지까지 확인해야 점검이 끝납니다.</p></div>
       <figure class="gl-shot"><div class="gl-shot__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../assets/img/gldf/status.jpg" alt="오픈 후 점검 현황 화면" width="1920" height="1080" loading="lazy"></figure>
       <ul class="tk-pts">
-        <li><b>세 장의 카드</b><span>런처 오픈 여부, 런처 외부 IP 유입, 인게임 외부 IP 유입을 나란히 두고 오픈 전 · 유입 대기 · 유입 확인 · 유입 없음 배지로 상태를 알려 줘요.</span></li>
-        <li><b>유입 추이</b><span>최근 18분 동안 분당 신규 외부 IP를 런처(파랑)와 인게임(청록)으로 나눠 보여 주고, 그래프와 표를 오갈 수 있어요.</span></li>
-        <li><b>최근 외부 IP</b><span>런처 · 인게임 각 6건을 보여 주되, IP는 일부만 보이게 가렸어요. 사내 · 클라우드 대역은 유입에서 빼요.</span></li>
+        <li><b>세 장의 카드</b><span>런처 오픈 여부, 런처 외부 IP 유입, 인게임 외부 IP 유입을 나란히 두고 오픈 전 · 유입 대기 · 유입 확인 · 유입 없음 배지로 상태를 알려 줍니다.</span></li>
+        <li><b>유입 추이</b><span>최근 18분 동안 분당 신규 외부 IP를 런처(파랑)와 인게임(청록)으로 나눠 보여 주고, 그래프와 표를 오갈 수 있습니다.</span></li>
+        <li><b>최근 외부 IP</b><span>런처 · 인게임 각 6건을 보여 주되, IP는 일부만 보이게 가렸습니다. 사내 · 클라우드 대역은 유입에서 뺍니다.</span></li>
       </ul>
       <div class="gl-states" style="margin-top:40px">
-        <figure><img src="../assets/img/gldf/before.jpg" alt="오픈 전 점검 현황" width="1920" height="1080" loading="lazy"><figcaption><b>오픈 전</b>파란 안내 배너와 0으로 채운 수치로, 비어 있는 게 오류가 아님을 알려 줘요.</figcaption></figure>
-        <figure><img src="../assets/img/gldf/status.jpg" alt="오픈 후 점검 현황" width="1920" height="1080" loading="lazy"><figcaption><b>오픈 후</b>런처와 인게임 모두 유입 확인 배지가 붙어요.</figcaption></figure>
-        <figure><img src="../assets/img/gldf/anomaly.jpg" alt="유입 이상 상태의 점검 현황" width="1920" height="1110" loading="lazy"><figcaption><b>이상</b>“오픈 후 17분이 지났지만 인게임 외부 IP 유입이 없습니다” 빨간 배너로 바로 알려요.</figcaption></figure>
+        <figure><img src="../assets/img/gldf/before.jpg" alt="오픈 전 점검 현황" width="1920" height="1080" loading="lazy"><figcaption><b>오픈 전</b>파란 안내 배너와 0으로 채운 수치로, 비어 있는 게 오류가 아님을 알려 줍니다.</figcaption></figure>
+        <figure><img src="../assets/img/gldf/status.jpg" alt="오픈 후 점검 현황" width="1920" height="1080" loading="lazy"><figcaption><b>오픈 후</b>런처와 인게임 모두 유입 확인 배지가 붙습니다.</figcaption></figure>
+        <figure><img src="../assets/img/gldf/anomaly.jpg" alt="유입 이상 상태의 점검 현황" width="1920" height="1110" loading="lazy"><figcaption><b>이상</b>“오픈 후 17분이 지났지만 인게임 외부 IP 유입이 없습니다” 빨간 배너로 바로 알립니다.</figcaption></figure>
       </div>
     </section>
 
@@ -271,20 +262,20 @@
     <section class="tk-w tk-sec">
       <div class="tk-head"><h2>기획하면서 정한 것들</h2><p class="tk-src">화면 기획서 Q&amp;A · 회의 기준</p></div>
       <ol class="gl-dec">
-        <li><h3>오픈 버튼은 시작 10분 뒤부터</h3><p>시스템은 1분 뒤부터 열 수 있지만, 점검 직후 실수로 여는 일을 막기 위해 회의에서 10분으로 맞췄어요. 종료 시각도 시작보다 최소 10분 뒤로만 고를 수 있어요.</p><em>회의 합의</em></li>
-        <li><h3>저장은 UTC, 보여 주기는 KST + UTC</h3><p>국내 운영자와 해외 담당자가 같은 화면을 보기 때문에, 한 시간대만 보여 주면 누군가는 매번 계산해야 했어요.</p><em>공통 규칙</em></li>
-        <li><h3>인게임 공지는 웹매니저 밖에서</h3><p>인게임 공지는 정해진 문구와 순서로 나가므로 입력란을 만들지 않았어요. 상세에는 나갈 순서만 보여 주고, 자동 발송은 서버팀과 함께 준비하고 있어요.</p><em>자동화 예정</em></li>
-        <li><h3>지난 점검과 비교하는 카드는 뺐어요</h3><p>직전 2~3회 점검 데이터에 기대야 해서 기준이 흔들렸어요. 대신 오픈 후 몇 분째 유입이 없는지를 바로 경고하는 쪽을 택했어요.</p><em>범위 조정</em></li>
+        <li><h3>오픈 버튼은 시작 10분 뒤부터</h3><p>시스템은 1분 뒤부터 열 수 있지만, 점검 직후 실수로 여는 일을 막기 위해 회의에서 10분으로 맞췄습니다. 종료 시각도 시작보다 최소 10분 뒤로만 고를 수 있습니다.</p><em>회의 합의</em></li>
+        <li><h3>저장은 UTC, 보여 주기는 KST + UTC</h3><p>국내 운영자와 해외 담당자가 같은 화면을 보기 때문에, 한 시간대만 보여 주면 누군가는 매번 계산해야 했습니다.</p><em>공통 규칙</em></li>
+        <li><h3>인게임 공지는 웹매니저 밖에서</h3><p>인게임 공지는 정해진 문구와 순서로 나가므로 입력란을 만들지 않았습니다. 상세에는 나갈 순서만 보여 주고, 자동 발송은 서버팀과 함께 준비하고 있습니다.</p><em>자동화 예정</em></li>
+        <li><h3>지난 점검과 비교하는 카드는 뺐습니다</h3><p>직전 2~3회 점검 데이터에 기대야 해서 기준이 흔들렸습니다. 대신 오픈 후 몇 분째 유입이 없는지를 바로 경고하는 쪽을 택했습니다.</p><em>범위 조정</em></li>
       </ol>
     </section>
 
-    <p class="tk-w tk-note">LNB의 점검 외 메뉴, 계정 ID, IP 주소, 내부 판별 기준은 보안을 위해 블러 처리했어요.</p>
+    <p class="tk-w tk-note">LNB의 점검 외 메뉴, 계정 ID, IP 주소, 내부 판별 기준은 보안을 위해 블러 처리했습니다.</p>
 
     <section class="tk-w tk-sec tk-end">
       <h2>프로젝트를 마치며</h2>
-      <p>점검은 짧게 끝나야 하는 일이라, 화면이 할 일은 <b>헷갈릴 틈을 없애는 것</b>이었어요.</p>
-      <p>시간대 계산, 공지 문구, 오픈 타이밍처럼 사람이 매번 확인하던 부분을<br>규칙으로 정하고 화면이 대신 보여 주도록 정리했어요.</p>
-      <p>인게임 공지 자동화가 붙으면,<br><b>등록부터 오픈 확인까지 한 메뉴에서 끝나는 흐름</b>이 완성돼요.</p>
+      <p>점검은 짧게 끝나야 하는 일이라, 화면이 할 일은 <b>헷갈릴 틈을 없애는 것</b>이었습니다.</p>
+      <p>시간대 계산, 공지 문구, 오픈 타이밍처럼 사람이 매번 확인하던 부분을<br>규칙으로 정하고 화면이 대신 보여 주도록 정리했습니다.</p>
+      <p>인게임 공지 자동화가 붙으면,<br><b>등록부터 오픈 확인까지 한 메뉴에서 끝나는 흐름</b>이 완성됩니다.</p>
     </section>
 
     <div class="tk-w tk-sec tk-pn">
@@ -316,6 +307,10 @@
 <script src="../assets/js/office-guide.js?v=guide-20261130a" data-root="../"></script>
 <script data-goatcounter="https://danb2512.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="../assets/js/soft-br.js?v=br-20261130a"></script>
+<script>
+(function(){var els=document.querySelectorAll('[data-stage]');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-play')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){x.target.classList.toggle('is-play',x.isIntersecting)})},{threshold:.35});els.forEach(function(e){io.observe(e)})})();
+</script>
 <script src="../assets/js/read-progress.js?v=read-20261130a"></script>
 </body>
 </html>
