@@ -550,7 +550,8 @@
       row('work/dnf-cms-v2.html', '던파 유니버스 CMS <span class="mtab__v">v2</span>'),
       row('work/media-insight.html', 'Media Insight'),
       row('work/media-insight-v2.html', 'Media Insight <span class="mtab__v">v2</span>'),
-      row('work/cyphers.html', '사이퍼즈 프로모션 배너')
+      row('work/cyphers.html', '사이퍼즈 프로모션 배너'),
+      row('work/gldf-maintenance.html', 'GLDF 웹매니저 점검')
     ]],
     ['about', 'About', [
       row('about.html', 'About me'),
