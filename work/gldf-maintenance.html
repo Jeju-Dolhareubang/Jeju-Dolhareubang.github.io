@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="../assets/vendor/phosphor/style.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=menuv2-20261214">
 <link rel="stylesheet" href="../assets/css/task-v2b.css?v=tk2-20261215d">
-<link rel="stylesheet" href="../assets/css/gldf.css?v=gl-20261215d">
+<link rel="stylesheet" href="../assets/css/gldf.css?v=gl-20261215g">
 <meta name="robots" content="noindex">
 <!-- Vercel Web Analytics: loaded only on the Vercel deployment (the path does not exist on GitHub Pages or locally) -->
 <script>
@@ -104,6 +104,37 @@
         <p><b>GLDF 웹매니저툴</b>은 글로벌 던전앤파이터의 홈페이지와 런처를 운영하는 사내 관리 도구입니다. 그중 <b>점검</b> 메뉴는 게임 점검 일정을 등록하고, 런처와 웹 점검 페이지에 나갈 공지를 관리하고, 오픈 직후 유저가 정상적으로 들어오는지 확인하는 곳입니다.</p>
         <p>점검은 시간과 공지가 한 번만 어긋나도 해외 유저 전체가 영향을 받습니다. 그래서 <b>시간대를 헷갈리지 않게</b>, <b>지금 어떤 상태인지 한눈에</b>, <b>오픈 후 이상이 있으면 바로 알 수 있게</b> 두 화면(점검 스케줄 · 점검 현황)을 기획하고 디자인했습니다.</p>
       </div>
+    </section>
+
+    <!-- As is -->
+    <section class="tk-w tk-sec">
+      <div class="tk-head"><h2>기존 화면은 서버 설정에 가까웠습니다</h2><p class="tk-src">기존 웹매니저 · Maintenance</p></div>
+      <figure class="gl-old"><div class="gl-shot"><div class="gl-shot__bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../assets/img/gldf/old_main.jpg" alt="기존 Maintenance 화면 — 서버 스케줄 명령어와 진행 중인 점검 정보" width="1833" height="1112" loading="lazy"></div><figcaption>기존 메인 · 서버 스케줄 명령어 아래에 진행 중인 점검이 있습니다</figcaption></figure>
+      <article class="gl-cmp">
+        <header><h3>#1 목록 한 줄에서 필요한 것만 읽히게</h3><p>기존 목록은 m_type, service_group 같은 필드명과 서버 명령어가 한 줄을 채우고 있었습니다. 운영자가 확인할 단계, 시간, 대상, 동작만 남겨 다시 배치했습니다.</p></header>
+        <div class="gl-cmp__ab">
+          <div class="gl-cmp__r"><p class="gl-cmp__k">BEFORE</p><div><div class="gl-cut"><div class="gl-cut__in"><img src="../assets/img/gldf/row_b.jpg" alt="기존 목록의 한 줄" width="1598" height="88" loading="lazy"></div></div><p class="gl-cmp__c">서버 명령어가 가장 넓은 자리를 차지하고, 동작은 A · X · E · N · D 한 글자 버튼으로 표시됩니다.</p></div></div>
+          <div class="gl-cmp__r gl-cmp__r--a"><p class="gl-cmp__k">AFTER</p><div><div class="gl-cut"><div class="gl-cut__in"><img src="../assets/img/gldf/row_a.jpg" alt="개선한 목록의 한 줄" width="1566" height="112" loading="lazy"><i class="gl-pin" style="left:4%;top:44%;width:9%;height:50%"><b>1</b></i><i class="gl-pin" style="left:20.8%;top:44%;width:22.6%;height:50%"><b>2</b></i><i class="gl-pin" style="left:44.4%;top:44%;width:8.8%;height:50%"><b>3</b></i><i class="gl-pin" style="left:92%;top:44%;width:7.2%;height:50%"><b>4</b></i></div></div></div></div>
+        </div>
+        <ol class="gl-cmp__l"><li>진행 단계를 배지로 표시하고, 가장 가까운 점검에는 남은 시간을 붙였습니다.</li><li>시작과 종료를 KST와 UTC 두 줄로 함께 표기했습니다.</li><li>점검 대상을 칩으로 나눠 잘리지 않고 읽히게 했습니다.</li><li>수정 · 삭제 · 상세를 아이콘으로 정리해 동작 열에 모았습니다.</li></ol>
+      </article>
+      <article class="gl-cmp">
+        <header><h3>#2 진행 중인 점검은 상태부터 보이게</h3><p>기존에는 항목명과 값이 같은 크기로 나열되어, 점검이 얼마나 남았는지 직접 계산해야 했습니다. 상태와 남은 시간을 먼저 보여 주는 카드로 바꿨습니다.</p></header>
+        <div class="gl-cmp__ab">
+          <div class="gl-cmp__r"><p class="gl-cmp__k">BEFORE</p><div><div class="gl-cut"><div class="gl-cut__in"><img src="../assets/img/gldf/now_b.jpg" alt="기존 진행 중인 점검 영역" width="1598" height="202" loading="lazy"></div></div><p class="gl-cmp__c">상태가 in Progress, confirm_yn= 0 처럼 시스템 값으로 표시되고, 점검 기간에는 시간대가 없습니다.</p></div></div>
+          <div class="gl-cmp__r gl-cmp__r--a"><p class="gl-cmp__k">AFTER</p><div><div class="gl-cut"><div class="gl-cut__in"><img src="../assets/img/gldf/now_a.jpg" alt="개선한 진행 중인 점검 카드" width="1570" height="244" loading="lazy"><i class="gl-pin" style="left:1%;top:15%;width:14.6%;height:69%"><b>1</b></i><i class="gl-pin" style="left:20.3%;top:27%;width:65.4%;height:31%"><b>2</b></i><i class="gl-pin" style="left:64%;top:59.5%;width:21.7%;height:12%"><b>3</b></i><i class="gl-pin" style="left:87.6%;top:26%;width:11.4%;height:48%"><b>4</b></i></div></div></div></div>
+        </div>
+        <ol class="gl-cmp__l"><li>상태를 가장 크게 표시하고, 바로 아래에 오픈 버튼을 두었습니다.</li><li>시작과 자동 오픈 시각 사이에 경과 시간과 남은 시간을 막대로 보여 줍니다.</li><li>공지가 지금 어디에 노출 중인지 표시하고 바로 열어 볼 수 있게 했습니다.</li><li>수정과 삭제를 오픈 버튼과 떨어뜨려 배치했습니다.</li></ol>
+      </article>
+      <article class="gl-cmp gl-cmp--2">
+        <header><h3>#3 등록할 때 직접 쓰는 일을 줄이게</h3><p>기존 팝업은 서버 명령어가 입력란에 노출되고, 공지는 빈 편집기에서 시작했습니다. 유형과 시간만 고르면 공지가 채워지도록 바꿨습니다.</p></header>
+        <div class="gl-cmp__ab">
+          <div class="gl-cmp__r"><p class="gl-cmp__k">BEFORE</p><div><div class="gl-cut"><div class="gl-cut__in"><img src="../assets/img/gldf/old_pop.jpg" alt="기존 점검 등록 팝업" width="900" height="441" loading="lazy"></div></div><p class="gl-cmp__c">서버 명령어 입력란과 빈 편집기가 함께 있습니다.</p></div></div>
+          <div class="gl-cmp__r gl-cmp__r--a"><p class="gl-cmp__k">AFTER</p><div><div class="gl-cut"><div class="gl-cut__in"><img src="../assets/img/gldf/register.jpg" alt="개선한 점검 등록 팝업" width="760" height="658" loading="lazy"><i class="gl-pin" style="left:27%;top:11.5%;width:25.8%;height:8%"><b>1</b></i><i class="gl-pin" style="left:27%;top:20.8%;width:70.5%;height:10.4%"><b>2</b></i><i class="gl-pin" style="left:27%;top:42.4%;width:70.5%;height:43.4%"><b>3</b></i></div></div></div></div>
+        </div>
+        <ol class="gl-cmp__l"><li>정기와 임시를 버튼으로 고르면 그에 맞는 공지 문구가 준비됩니다.</li><li>KST로 입력하고, 저장될 UTC 값을 바로 아래에서 확인합니다.</li><li>영문 템플릿에 시간대별 시각이 자동으로 들어갑니다.</li></ol>
+      </article>
+      <p class="gl-cmp__more">기존 화면에 없던 <b>오픈 후 유저 유입 확인</b>은 점검 현황 화면을 새로 만들어 해결했습니다.</p>
     </section>
 
     <!-- Common rules -->
@@ -269,7 +300,7 @@
       </ol>
     </section>
 
-    <p class="tk-w tk-note">LNB의 점검 외 메뉴, 계정 ID, IP 주소, 내부 판별 기준은 보안을 위해 블러 처리했습니다.</p>
+    <p class="tk-w tk-note">LNB의 점검 외 메뉴, 계정 ID, IP 주소, 서버 명령어, 기존 화면의 공지 본문, 내부 판별 기준은 보안을 위해 블러 처리했습니다.</p>
 
     <section class="tk-w tk-sec tk-end">
       <h2>프로젝트를 마치며</h2>
